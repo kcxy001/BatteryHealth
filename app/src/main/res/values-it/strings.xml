@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Modified from ABattery (https://github.com/abanana84/abattery); see NOTICE and LICENSE. -->
+<resources>
+    <string name="app_name">Salute batteria e cicli</string>
+    <string name="app_bar_title">Salute batteria</string>
+    <string name="section_status">Stato</string>
+    <string name="status_charging">In carica</string>
+    <string name="status_discharging">In scarica</string>
+    <string name="status_full">Piena</string>
+    <string name="status_not_charging">Non in carica</string>
+    <string name="status_unknown">Sconosciuto</string>
+    <string name="plug_ac">AC</string>
+    <string name="plug_usb">USB</string>
+    <string name="plug_dock">Dock</string>
+    <string name="plug_wireless">Wireless</string>
+    <string name="health_excellent">Eccellente</string>
+    <string name="health_good">Buona</string>
+    <string name="health_fair">Discreta</string>
+    <string name="health_poor">Scarsa</string>
+    <string name="health_unknown">Sconosciuto</string>
+    <string name="section_temperature">Temperatura</string>
+    <string name="section_voltage">Tensione</string>
+    <string name="section_power">Potenza</string>
+    <string name="current_flow_title">Corrente</string>
+    <string name="label_cycle_count">Conteggio cicli</string>
+    <string name="value_na">N/D</string>
+    <string name="cycle_estimated">~%d</string>
+    <string name="msg_reading_battery">Lettura informazioni batteria…</string>
+    <string name="em_dash">—</string>
+    <string name="cd_more_options">Altre opzioni</string>
+    <string name="menu_language">Lingua</string>
+    <string name="menu_about">Info</string>
+    <string name="language_title">Scegli lingua</string>
+    <string name="language_follow_system">Lingua del dispositivo</string>
+    <string name="dialog_version">Versione %1$s</string>
+    <string name="action_ok">OK</string>
+    <string name="action_close">Chiudi</string>
+    <string name="cd_theme_menu">Tema</string>
+    <string name="theme_system">Come il dispositivo</string>
+    <string name="theme_light">Chiaro</string>
+    <string name="theme_dark">Scuro</string>
+    <string name="history_close_detail">Chiudi dettagli</string>
+    <string name="history_select_detail">Seleziona una sessione per visualizzarne i dettagli.</string>
+    <string name="session_detail_load_failed">Impossibile leggere questa sessione. Riprova.</string>
+    <string name="session_detail_retry">Riprova</string>
+    <string name="profile_effective_date">Data (yyyy-MM-dd)</string>
+    <string name="profile_effective_time">Ora (HH:mm)</string>
+</resources>

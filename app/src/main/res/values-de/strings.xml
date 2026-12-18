@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Modified from ABattery (https://github.com/abanana84/abattery); see NOTICE and LICENSE. -->
+<resources>
+    <string name="app_name">Batteriegesundheit &amp; Zyklen</string>
+    <string name="app_bar_title">Batteriezustand</string>
+    <string name="section_status">Status</string>
+    <string name="status_charging">Wird geladen</string>
+    <string name="status_discharging">Entlädt</string>
+    <string name="status_full">Voll</string>
+    <string name="status_not_charging">Lädt nicht</string>
+    <string name="status_unknown">Unbekannt</string>
+    <string name="plug_ac">Netz</string>
+    <string name="plug_usb">USB</string>
+    <string name="plug_dock">Dock</string>
+    <string name="plug_wireless">Kabellos</string>
+    <string name="health_excellent">Ausgezeichnet</string>
+    <string name="health_good">Gut</string>
+    <string name="health_fair">Mäßig</string>
+    <string name="health_poor">Schlecht</string>
+    <string name="health_unknown">Unbekannt</string>
+    <string name="section_temperature">Temperatur</string>
+    <string name="section_voltage">Spannung</string>
+    <string name="section_power">Leistung</string>
+    <string name="current_flow_title">Strom</string>
+    <string name="label_cycle_count">Zyklenzahl</string>
+    <string name="value_na">k. A.</string>
+    <string name="cycle_estimated">~%d</string>
+    <string name="msg_reading_battery">Batteriedaten werden gelesen…</string>
+    <string name="em_dash">—</string>
+    <string name="cd_more_options">Weitere Optionen</string>
+    <string name="menu_language">Sprache</string>
+    <string name="menu_about">Über</string>
+    <string name="language_title">Sprache wählen</string>
+    <string name="language_follow_system">Gerätesprache verwenden</string>
+    <string name="dialog_version">Version %1$s</string>
+    <string name="action_ok">OK</string>
+    <string name="action_close">Schließen</string>
+    <string name="cd_theme_menu">Thema</string>
+    <string name="theme_system">Wie Gerät</string>
+    <string name="theme_light">Hell</string>
+    <string name="theme_dark">Dunkel</string>
+    <string name="history_close_detail">Details schließen</string>
+    <string name="history_select_detail">Wähle eine Sitzung aus, um ihre Details anzuzeigen.</string>
+    <string name="session_detail_load_failed">Diese Sitzung konnte nicht gelesen werden. Versuche es erneut.</string>
+    <string name="session_detail_retry">Erneut versuchen</string>
+    <string name="profile_effective_date">Datum (yyyy-MM-dd)</string>
+    <string name="profile_effective_time">Uhrzeit (HH:mm)</string>
+</resources>

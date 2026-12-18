@@ -1,0 +1,26 @@
+Battery Health records charging and discharging sessions on your Android phone or tablet, then connects those records to capacity measurements, health trends and estimates based on your own usage history.
+
+FOLLOW YOUR BATTERY OVER TIME
+See live level, charging state, current, temperature, voltage and calculated power. Current and temperature charts offer 1-minute, 10-minute, 1-hour and 12-hour views. Review individual health measurements and adjust the date window used to read the trend.
+
+TRACE THE RECORD BEHIND AN ESTIMATE
+Browse separate charging and discharging histories. Open a session to inspect its timing, battery range, samples, selected charging interval and quality evidence. Missing readings, gaps, counter jumps and battery boundaries affect eligibility; the app explains when it needs more usable data.
+
+ESTIMATE FOR YOUR OWN USE
+Review current-charge and full-charge continuous screen-on and standby estimates. Optional app-usage access can refine estimates with foreground intervals. These values describe the whole device during an app's use, including screen, network and system load; they are not isolated process power measurements.
+
+KEEP OLD AND NEW BATTERIES SEPARATE
+Battery profiles record design capacity and replacement boundaries. Old sessions and saved health snapshots remain available while a new battery builds its own measurements. Export a ZIP through the system file picker and merge a validated backup without duplicating existing records.
+
+CONTROL MONITORING
+Set separate intervals for charging, screen-on use and standby. Configure charge-level and high/low-temperature alerts, storage limits and notification visibility. Explicit monitoring stops are remembered. Background behavior still depends on your device's system policies.
+
+USE THE SPACE AVAILABLE
+Phone pages use a readable single column. Wider windows can use tightly stacked two-column cards, and history can place the list beside the selected session. Layout follows the available window, height and font scale, preserving selection and drafts when space changes.
+
+LOCAL DATA
+No ads, in-app purchases, account system, analytics SDK or Internet permission. Records and calculations stay on the device. Notification and usage permissions are optional features with separate purposes. A backup location chosen through Android may be handled by a third-party file provider.
+
+Android 8.0 or newer. Chinese and default English cover the current features; 14 additional language selections still use English fallback for untranslated additions. Hardware reporting differs by manufacturer, and capacity and endurance estimates depend on usable measurements.
+
+This is an independent community derivative of ABattery (now abCheck), retaining the original Apache 2.0 license and attribution. It is not an official ABattery release. The public package uses the independent application id io.github.kcxy001.batteryhealth. Project screenshots show this implementation on an Android 16 emulator with clearly synthetic demonstration data; regression fixtures are desensitized and are not raw device exports.

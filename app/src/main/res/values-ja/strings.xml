@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Modified from ABattery (https://github.com/abanana84/abattery); see NOTICE and LICENSE. -->
+<resources>
+    <string name="app_name">バッテリー健康とサイクル</string>
+    <string name="app_bar_title">バッテリー状態</string>
+    <string name="section_status">状態</string>
+    <string name="status_charging">充電中</string>
+    <string name="status_discharging">放電中</string>
+    <string name="status_full">満充電</string>
+    <string name="status_not_charging">充電していません</string>
+    <string name="status_unknown">不明</string>
+    <string name="plug_ac">AC</string>
+    <string name="plug_usb">USB</string>
+    <string name="plug_dock">ドック</string>
+    <string name="plug_wireless">ワイヤレス</string>
+    <string name="health_excellent">最高</string>
+    <string name="health_good">良好</string>
+    <string name="health_fair">普通</string>
+    <string name="health_poor">不良</string>
+    <string name="health_unknown">不明</string>
+    <string name="section_temperature">温度</string>
+    <string name="section_voltage">電圧</string>
+    <string name="section_power">電力</string>
+    <string name="current_flow_title">電流</string>
+    <string name="label_cycle_count">サイクル数</string>
+    <string name="value_na">該当なし</string>
+    <string name="cycle_estimated">約 %d</string>
+    <string name="msg_reading_battery">バッテリー情報を読み取り中…</string>
+    <string name="em_dash">—</string>
+    <string name="cd_more_options">その他のオプション</string>
+    <string name="menu_language">言語</string>
+    <string name="menu_about">について</string>
+    <string name="language_title">言語を選択</string>
+    <string name="language_follow_system">端末の言語に合わせる</string>
+    <string name="dialog_version">バージョン %1$s</string>
+    <string name="action_ok">OK</string>
+    <string name="action_close">閉じる</string>
+    <string name="cd_theme_menu">テーマ</string>
+    <string name="theme_system">端末に合わせる</string>
+    <string name="theme_light">ライト</string>
+    <string name="theme_dark">ダーク</string>
+    <string name="history_close_detail">詳細を閉じる</string>
+    <string name="history_select_detail">詳細を表示するセッションを選択してください。</string>
+    <string name="session_detail_load_failed">セッションを読み込めません。もう一度お試しください。</string>
+    <string name="session_detail_retry">再試行</string>
+    <string name="profile_effective_date">日付 (yyyy-MM-dd)</string>
+    <string name="profile_effective_time">時刻 (HH:mm)</string>
+</resources>

@@ -1,0 +1,1 @@
+Local battery history, health trends and personal screen-on/standby estimates.

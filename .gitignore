@@ -1,0 +1,51 @@
+# Modified from ABattery (https://github.com/abanana84/abattery); see NOTICE and LICENSE.
+# Gradle / Kotlin / IDE local state
+.gradle/
+.kotlin/
+.idea/
+*.iml
+local.properties
+**/build/
+captures/
+
+# Build outputs and package artifacts
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+*.log
+
+# Signing material and local secrets
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+keystore.properties
+secrets.properties
+google-services.json
+.env
+.env.*
+
+# Local app data, backups, captures and working archives
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.sqlite-*
+*.bak
+*.backup
+*.zip
+local-data/
+local-backups/
+local-artifacts/
+local-notes/
+screenshots/
+*.tmp
+*.log.*
+
+# OS / tool metadata
+.DS_Store
+Thumbs.db

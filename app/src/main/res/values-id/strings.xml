@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Modified from ABattery (https://github.com/abanana84/abattery); see NOTICE and LICENSE. -->
+<resources>
+    <string name="app_name">Kesehatan Baterai &amp; Siklus</string>
+    <string name="app_bar_title">Kesehatan baterai</string>
+    <string name="section_status">Status</string>
+    <string name="status_charging">Mengisi daya</string>
+    <string name="status_discharging">Mengosongkan</string>
+    <string name="status_full">Penuh</string>
+    <string name="status_not_charging">Tidak mengisi</string>
+    <string name="status_unknown">Tidak diketahui</string>
+    <string name="plug_ac">AC</string>
+    <string name="plug_usb">USB</string>
+    <string name="plug_dock">Dock</string>
+    <string name="plug_wireless">Nirkabel</string>
+    <string name="health_excellent">Sangat baik</string>
+    <string name="health_good">Baik</string>
+    <string name="health_fair">Cukup</string>
+    <string name="health_poor">Buruk</string>
+    <string name="health_unknown">Tidak diketahui</string>
+    <string name="section_temperature">Suhu</string>
+    <string name="section_voltage">Tegangan</string>
+    <string name="section_power">Daya</string>
+    <string name="current_flow_title">Arus</string>
+    <string name="label_cycle_count">Jumlah siklus</string>
+    <string name="value_na">T/A</string>
+    <string name="cycle_estimated">~%d</string>
+    <string name="msg_reading_battery">Membaca informasi baterai…</string>
+    <string name="em_dash">—</string>
+    <string name="cd_more_options">Opsi lainnya</string>
+    <string name="menu_language">Bahasa</string>
+    <string name="menu_about">Tentang</string>
+    <string name="language_title">Pilih bahasa</string>
+    <string name="language_follow_system">Ikuti bahasa perangkat</string>
+    <string name="dialog_version">Versi %1$s</string>
+    <string name="action_ok">OK</string>
+    <string name="action_close">Tutup</string>
+    <string name="cd_theme_menu">Tema</string>
+    <string name="theme_system">Ikuti perangkat</string>
+    <string name="theme_light">Terang</string>
+    <string name="theme_dark">Gelap</string>
+    <string name="history_close_detail">Tutup detail</string>
+    <string name="history_select_detail">Pilih sesi untuk melihat detailnya.</string>
+    <string name="session_detail_load_failed">Sesi ini tidak dapat dibaca. Coba lagi.</string>
+    <string name="session_detail_retry">Coba lagi</string>
+    <string name="profile_effective_date">Tanggal (yyyy-MM-dd)</string>
+    <string name="profile_effective_time">Waktu (HH:mm)</string>
+</resources>

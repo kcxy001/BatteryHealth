@@ -1,0 +1,135 @@
+// Modified from ABattery (https://github.com/abanana84/abattery); see NOTICE and LICENSE.
+package com.abanana.abattery.ui.theme
+
+import androidx.compose.foundation.isSystemInDarkTheme
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.darkColorScheme
+import androidx.compose.material3.lightColorScheme
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.runtime.Immutable
+import androidx.compose.runtime.ReadOnlyComposable
+import androidx.compose.runtime.staticCompositionLocalOf
+import androidx.compose.ui.graphics.Color
+
+@Immutable
+data class AbatteryColors(
+    val background: Color,
+    val surfaceLow: Color,
+    val surfaceHigh: Color,
+    val surfaceHighest: Color,
+    val primaryGreen: Color,
+    val primaryContainer: Color,
+    val secondary: Color,
+    val onSurface: Color,
+    val onSurfaceVar: Color,
+    val outline: Color,
+    val outlineVariant: Color,
+    val error: Color,
+    val healthMeasurement: Color,
+    val healthFit: Color,
+)
+
+private val DarkAbatteryColors = AbatteryColors(
+    background = BgDark,
+    surfaceLow = SurfaceLow,
+    surfaceHigh = SurfaceHigh,
+    surfaceHighest = SurfaceHighest,
+    primaryGreen = PrimaryGreen,
+    primaryContainer = PrimaryContainer,
+    secondary = SecondaryColor,
+    onSurface = OnSurface,
+    onSurfaceVar = OnSurfaceVar,
+    outline = OutlineColor,
+    outlineVariant = OutlineVariant,
+    error = ErrorColor,
+    healthMeasurement = PrimaryGreen,
+    healthFit = PrimaryGreen,
+)
+
+private val LightAbatteryColors = AbatteryColors(
+    background = LightBg,
+    surfaceLow = LightSurfaceLow,
+    surfaceHigh = LightSurfaceHigh,
+    surfaceHighest = LightSurfaceHighest,
+    primaryGreen = LightPrimaryGreen,
+    primaryContainer = LightPrimaryContainer,
+    secondary = LightSecondary,
+    onSurface = LightOnSurface,
+    onSurfaceVar = LightOnSurfaceVar,
+    outline = LightOutline,
+    outlineVariant = LightOutlineVariant,
+    error = LightError,
+    healthMeasurement = LightPrimaryGreen,
+    healthFit = LightPrimaryGreen,
+)
+
+private val AppDarkMaterial = darkColorScheme(
+    background = BgDark,
+    surface = SurfaceLow,
+    surfaceVariant = SurfaceHigh,
+    surfaceContainerLow = SurfaceLow,
+    surfaceContainerHigh = SurfaceHigh,
+    primary = PrimaryGreen,
+    primaryContainer = PrimaryContainer,
+    secondary = SecondaryColor,
+    onBackground = OnSurface,
+    onSurface = OnSurface,
+    onSurfaceVariant = OnSurfaceVar,
+    outline = OutlineColor,
+    outlineVariant = OutlineVariant,
+    error = ErrorColor,
+)
+
+private val AppLightMaterial = lightColorScheme(
+    background = LightBg,
+    surface = LightSurfaceLow,
+    surfaceVariant = LightSurfaceHigh,
+    surfaceContainerLow = LightSurfaceLow,
+    surfaceContainerHigh = LightSurfaceHigh,
+    primary = LightPrimaryGreen,
+    primaryContainer = LightPrimaryContainer,
+    secondary = LightSecondary,
+    onBackground = LightOnSurface,
+    onSurface = LightOnSurface,
+    onSurfaceVariant = LightOnSurfaceVar,
+    outline = LightOutline,
+    outlineVariant = LightOutlineVariant,
+    error = LightError,
+)
+
+private val LocalAbatteryColors = staticCompositionLocalOf { DarkAbatteryColors }
+
+object AppTheme {
+    val colors: AbatteryColors
+        @Composable
+        @ReadOnlyComposable
+        get() = LocalAbatteryColors.current
+}
+
+@Composable
+fun ABatteryTheme(
+    darkTheme: Boolean,
+    content: @Composable () -> Unit,
+) {
+    val extended = if (darkTheme) DarkAbatteryColors else LightAbatteryColors
+    val material = if (darkTheme) AppDarkMaterial else AppLightMaterial
+    CompositionLocalProvider(LocalAbatteryColors provides extended) {
+        MaterialTheme(
+            colorScheme = material,
+            typography = AppMaterialTypography,
+            shapes = UiShapes.material,
+            content = content,
+        )
+    }
+}
+
+@Composable
+fun rememberThemeDark(themeMode: ThemeMode): Boolean {
+    val systemDark = isSystemInDarkTheme()
+    return when (themeMode) {
+        ThemeMode.SYSTEM -> systemDark
+        ThemeMode.LIGHT -> false
+        ThemeMode.DARK -> true
+    }
+}

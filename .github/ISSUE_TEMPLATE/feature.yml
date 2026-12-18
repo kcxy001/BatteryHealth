@@ -1,0 +1,33 @@
+# Modified from ABattery (https://github.com/abanana84/abattery); see NOTICE and LICENSE.
+name: 功能建议
+description: 提出能改善长期记录、估计解释或手机/平板使用体验的建议。
+title: "[建议] "
+labels: [enhancement, needs-triage]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: 想解决的使用问题
+      description: 描述你在哪个场景需要什么信息或操作。
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 希望的行为
+      description: 说明输入、展示与返回方式；图表或估计建议补充可用的数据来源。
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: 现在的做法与可选方案
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: 依据
+      options:
+        - label: 已检查当前项目与现有建议。
+          required: true
+        - label: 没有把设备不可读取的数据当作确定结果。
+          required: true

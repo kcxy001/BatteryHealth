@@ -1,0 +1,63 @@
+# Modified from ABattery (https://github.com/abanana84/abattery); see NOTICE and LICENSE.
+name: 设备情况
+description: 补充本项目在实际设备上的读数、后台和布局情况。
+title: "[设备] "
+labels: [compatibility, testing]
+body:
+  - type: input
+    id: app-version
+    attributes:
+      label: 应用版本
+      placeholder: "1.3.0-preview.1"
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: 厂商与型号
+      description: 不填写序列号。
+    validations:
+      required: true
+  - type: input
+    id: android-version
+    attributes:
+      label: Android与厂商系统版本
+    validations:
+      required: true
+  - type: dropdown
+    id: install-source
+    attributes:
+      label: 安装来源
+      options: [本仓库源码构建, 本项目APK, 上游版本, 其他]
+    validations:
+      required: true
+  - type: checkboxes
+    id: available-fields
+    attributes:
+      label: 实际可读取或使用的功能
+      options:
+        - label: 电量、充电状态、温度与电压
+        - label: 电流与功率
+        - label: 系统循环信息
+        - label: 设计容量及其来源
+        - label: 系统满充容量
+        - label: 有效充电容量与健康点
+        - label: 亮屏或待机历史估计
+        - label: 双列或历史分栏
+  - type: textarea
+    id: unavailable-fields
+    attributes:
+      label: 缺失或异常表现
+      description: 区分系统读数缺失、样本不足、后台中断和界面问题。
+  - type: textarea
+    id: notes
+    attributes:
+      label: 实际检查范围
+      description: 说明充电状态、权限、窗口与字体；不以能打开应用代替所有功能通过。
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: 信息范围
+      options:
+        - label: 使用的是当前项目的实际结果，未附序列号、账号或完整备份。
+          required: true

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Modified from ABattery (https://github.com/abanana84/abattery); see NOTICE and LICENSE. -->
+<resources>
+    <string name="app_name">Pil sağlığı ve döngüler</string>
+    <string name="app_bar_title">Pil sağlığı</string>
+    <string name="section_status">Durum</string>
+    <string name="status_charging">Şarj oluyor</string>
+    <string name="status_discharging">Boşalıyor</string>
+    <string name="status_full">Dolu</string>
+    <string name="status_not_charging">Şarj olmuyor</string>
+    <string name="status_unknown">Bilinmiyor</string>
+    <string name="plug_ac">AC</string>
+    <string name="plug_usb">USB</string>
+    <string name="plug_dock">İstasyon</string>
+    <string name="plug_wireless">Kablosuz</string>
+    <string name="health_excellent">Mükemmel</string>
+    <string name="health_good">İyi</string>
+    <string name="health_fair">Orta</string>
+    <string name="health_poor">Kötü</string>
+    <string name="health_unknown">Bilinmiyor</string>
+    <string name="section_temperature">Sıcaklık</string>
+    <string name="section_voltage">Gerilim</string>
+    <string name="section_power">Güç</string>
+    <string name="current_flow_title">Akım</string>
+    <string name="label_cycle_count">Döngü sayısı</string>
+    <string name="value_na">Yok</string>
+    <string name="cycle_estimated">~%d</string>
+    <string name="msg_reading_battery">Pil bilgisi okunuyor…</string>
+    <string name="em_dash">—</string>
+    <string name="cd_more_options">Diğer seçenekler</string>
+    <string name="menu_language">Dil</string>
+    <string name="menu_about">Hakkında</string>
+    <string name="language_title">Dil seçin</string>
+    <string name="language_follow_system">Cihaz dilini kullan</string>
+    <string name="dialog_version">Sürüm %1$s</string>
+    <string name="action_ok">Tamam</string>
+    <string name="action_close">Kapat</string>
+    <string name="cd_theme_menu">Tema</string>
+    <string name="theme_system">Cihazla aynı</string>
+    <string name="theme_light">Açık</string>
+    <string name="theme_dark">Koyu</string>
+    <string name="history_close_detail">Ayrıntıları kapat</string>
+    <string name="history_select_detail">Ayrıntılarını görmek için bir oturum seçin.</string>
+    <string name="session_detail_load_failed">Bu oturum okunamadı. Tekrar deneyin.</string>
+    <string name="session_detail_retry">Tekrar dene</string>
+    <string name="profile_effective_date">Tarih (yyyy-MM-dd)</string>
+    <string name="profile_effective_time">Saat (HH:mm)</string>
+</resources>

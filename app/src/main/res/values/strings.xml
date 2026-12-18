@@ -1,0 +1,388 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Modified from ABattery (https://github.com/abanana84/abattery); see NOTICE and LICENSE. -->
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="app_name">Battery Health &amp; Cycles</string>
+    <string name="app_bar_title">Battery Health</string>
+    <string name="section_status">Status</string>
+    <string name="status_charging">Charging</string>
+    <string name="status_discharging">Discharging</string>
+    <string name="status_full">Full</string>
+    <string name="status_not_charging">Not charging</string>
+    <string name="status_unknown">Unknown</string>
+    <string name="plug_ac">AC</string>
+    <string name="plug_usb">USB</string>
+    <string name="plug_dock">Dock</string>
+    <string name="plug_wireless">Wireless</string>
+    <string name="health_excellent">Excellent</string>
+    <string name="health_good">Good</string>
+    <string name="health_fair">Fair</string>
+    <string name="health_poor">Poor</string>
+    <string name="health_unknown">Unknown</string>
+    <string name="section_temperature">Temperature</string>
+    <string name="section_voltage">Voltage</string>
+    <string name="section_power">Power</string>
+    <string name="current_flow_title">Current</string>
+    <string name="label_cycle_count">Cycle Count</string>
+    <string name="value_na">N/A</string>
+    <string name="cycle_estimated">~%d</string>
+    <string name="msg_reading_battery">Reading battery information…</string>
+    <string name="em_dash">—</string>
+    <string name="cd_more_options">More options</string>
+    <string name="menu_language">Language</string>
+    <string name="menu_about">About</string>
+    <string name="language_title">Choose language</string>
+    <string name="language_follow_system">Use device language</string>
+    <string name="dialog_version">Version %1$s</string>
+    <string name="action_ok">OK</string>
+    <string name="action_close">Close</string>
+    <string name="cd_theme_menu">Theme</string>
+    <string name="theme_system">Match device</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <!-- Advanced features use English fallback in locales not yet translated. -->
+    <string name="section_health" tools:ignore="MissingTranslation">Battery health (estimated)</string>
+    <string name="health_percent_value" tools:ignore="MissingTranslation">%d%%</string>
+    <string name="health_estimated_capacity" tools:ignore="MissingTranslation">Estimated capacity</string>
+    <string name="health_need_sessions" formatted="false" tools:ignore="MissingTranslation">Estimates appear after completed charge sessions (≥10% SOC span) are recorded</string>
+    <string name="life_hours_value" tools:ignore="MissingTranslation">%1$dh %2$02dm</string>
+    <string name="life_time_to_full_hint" tools:ignore="MissingTranslation">Time to full</string>
+    <string name="life_time_to_full_soon" tools:ignore="MissingTranslation">Almost full</string>
+    <string name="life_screen_on_rate" tools:ignore="MissingTranslation">Screen-on drain</string>
+    <string name="life_screen_off_rate" tools:ignore="MissingTranslation">Screen-off drain</string>
+    <string name="life_drain_rate_value" tools:ignore="MissingTranslation">%d mAh/h</string>
+    <string name="battery_life_detail_title" tools:ignore="MissingTranslation">Battery life details</string>
+    <string name="life_section_screen_on" tools:ignore="MissingTranslation">Screen-on endurance</string>
+    <string name="life_section_standby" tools:ignore="MissingTranslation">Standby endurance</string>
+    <string name="life_section_apps" tools:ignore="MissingTranslation">Per-app average drain</string>
+    <string name="life_standby_caption" tools:ignore="MissingTranslation">Screen off, fully charged</string>
+    <string name="life_days_value" tools:ignore="MissingTranslation">%1$dd %2$dh</string>
+    <string name="life_current_soc_screen_on" tools:ignore="MissingTranslation">Screen-on time left at current charge</string>
+    <string name="life_current_soc_standby" tools:ignore="MissingTranslation">Standby left at current charge</string>
+    <string name="life_app_full_charge" tools:ignore="MissingTranslation">Full charge on this app alone</string>
+    <string name="life_apps_need_data" tools:ignore="MissingTranslation">Per-app estimates need more discharge sessions and app usage data</string>
+    <string name="life_apps_hint" tools:ignore="MissingTranslation">Whole-device drain while the app is in foreground, including screen and system use.</string>
+    <string name="section_monitor" tools:ignore="MissingTranslation">Monitoring</string>
+    <string name="monitor_status_stopped" tools:ignore="MissingTranslation">Stopped</string>
+    <string name="monitor_today_samples" tools:ignore="MissingTranslation">Samples today</string>
+    <string name="monitor_session_charged" tools:ignore="MissingTranslation">Charged this session</string>
+    <string name="monitor_keepalive" tools:ignore="MissingTranslation">Allow background running</string>
+    <string name="monitor_hint_hyperos" tools:ignore="MissingTranslation">Xiaomi/HyperOS: also enable Autostart and set battery saver to "No restrictions" in system settings, or background recording may be stopped.</string>
+    <string name="monitor_hide_notification" tools:ignore="MissingTranslation">Hide persistent notification</string>
+    <string name="notif_channel_settings" tools:ignore="MissingTranslation">Notification channel settings</string>
+    <string name="notif_channel_name" tools:ignore="MissingTranslation">Battery monitoring</string>
+    <string name="notif_title" tools:ignore="MissingTranslation">Battery monitoring running</string>
+    <string name="notif_text_idle" tools:ignore="MissingTranslation">Recording battery data</string>
+    <string name="section_charge_history" tools:ignore="MissingTranslation">Charge sessions</string>
+    <string name="section_discharge_history" tools:ignore="MissingTranslation">Discharge sessions</string>
+    <string name="session_ongoing" tools:ignore="MissingTranslation">Ongoing</string>
+    <string name="session_interrupted" tools:ignore="MissingTranslation">Interrupted</string>
+    <string name="session_duration" tools:ignore="MissingTranslation">Duration</string>
+    <string name="session_soc_change" tools:ignore="MissingTranslation">SOC change</string>
+    <string name="session_mah_in" tools:ignore="MissingTranslation">Charged</string>
+    <string name="session_mah_used" tools:ignore="MissingTranslation">Used</string>
+    <string name="session_avg_current" tools:ignore="MissingTranslation">Avg current</string>
+    <string name="session_peak_current" tools:ignore="MissingTranslation">Peak current</string>
+    <string name="session_screen_on" tools:ignore="MissingTranslation">Screen-on</string>
+    <string name="session_app_usage" tools:ignore="MissingTranslation">App usage</string>
+    <string name="app_usage_minutes" tools:ignore="MissingTranslation">%d min</string>
+    <string name="app_usage_hour_min" tools:ignore="MissingTranslation">%d h %d min</string>
+    <string name="usage_access" tools:ignore="MissingTranslation">Allow app usage access</string>
+    <string name="history_title" tools:ignore="MissingTranslation">History</string>
+    <string name="action_back" tools:ignore="MissingTranslation">Back</string>
+    <string name="history_charge_tab" tools:ignore="MissingTranslation">Charging</string>
+    <string name="history_discharge_tab" tools:ignore="MissingTranslation">Discharging</string>
+    <string name="history_battery_chart_range" tools:ignore="MissingTranslation">Start → end</string>
+    <string name="history_battery_chart_accessibility" tools:ignore="MissingTranslation">Battery ranges, vertical axis 0–100%%, %1$d sessions; %2$s</string>
+    <string name="history_battery_chart_selected" tools:ignore="MissingTranslation">%1$s · %2$s → %3$s (%4$s)</string>
+    <string name="history_battery_chart_empty" tools:ignore="MissingTranslation">No battery records yet</string>
+    <string name="history_charge_empty" tools:ignore="MissingTranslation">No charging records yet. Completed charge sessions will appear here.</string>
+    <string name="history_discharge_empty" tools:ignore="MissingTranslation">No discharging records yet. Completed discharge sessions will appear here.</string>
+    <string name="session_start_time" tools:ignore="MissingTranslation">Started</string>
+    <string name="session_end_time" tools:ignore="MissingTranslation">Ended</string>
+    <string name="session_avg_temperature" tools:ignore="MissingTranslation">Avg temperature</string>
+    <string name="session_duration_compact" tools:ignore="MissingTranslation">%1$dh %2$dm</string>
+    <string name="section_history_overview" tools:ignore="MissingTranslation">History overview</string>
+    <string name="view_all" tools:ignore="MissingTranslation">View all</string>
+    <string name="overview_charge_count" tools:ignore="MissingTranslation">Completed charges</string>
+    <string name="overview_discharge_count" tools:ignore="MissingTranslation">Completed discharges</string>
+    <string name="overview_last_charge" tools:ignore="MissingTranslation">Last charge</string>
+    <string name="overview_count_value" tools:ignore="MissingTranslation">%d total</string>
+    <string name="session_temp_range" tools:ignore="MissingTranslation">Temperature</string>
+    <string name="session_sample_count" tools:ignore="MissingTranslation">Samples</string>
+    <string name="session_max_gap" tools:ignore="MissingTranslation">Max gap</string>
+    <string name="session_avg_power" tools:ignore="MissingTranslation">Avg power</string>
+    <string name="session_capacity_est" tools:ignore="MissingTranslation">Est. capacity</string>
+    <string name="session_screen_caption" tools:ignore="MissingTranslation">Screen on</string>
+    <string name="session_app_caption" tools:ignore="MissingTranslation">App usage</string>
+    <string name="session_detail_title" tools:ignore="MissingTranslation">Session detail</string>
+    <string name="session_stats_title" tools:ignore="MissingTranslation">Statistics</string>
+    <string name="session_counter_start" tools:ignore="MissingTranslation">Counter at start</string>
+    <string name="session_counter_end" tools:ignore="MissingTranslation">Counter at end</string>
+    <string name="app_usage_summary" tools:ignore="MissingTranslation">%1$d apps · %2$d%% of session</string>
+    <string name="monitor_hint_redmagic" tools:ignore="MissingTranslation">RedMagic OS: enable Autostart and exclude the app from background freezing (Battery → Background power management), or sampling may pause while idle.</string>
+    <string name="monitor_hint_generic" tools:ignore="MissingTranslation">Allow background running and disable battery optimization for this app, or background recording may be stopped.</string>
+    <!-- Dashboard charts and endurance -->
+    <string name="life_remaining_headline" tools:ignore="MissingTranslation">Continuous screen-on time left</string>
+    <string name="life_learning" tools:ignore="MissingTranslation">Learning your usage…</string>
+    <string name="life_full_screen_on" tools:ignore="MissingTranslation">Continuous screen-on from full charge</string>
+    <string name="chart_one_minute" tools:ignore="MissingTranslation">1 min</string>
+    <string name="chart_ten_minutes" tools:ignore="MissingTranslation">10 min</string>
+    <string name="chart_one_hour" tools:ignore="MissingTranslation">1 h</string>
+    <string name="chart_twelve_hours" tools:ignore="MissingTranslation">12 h</string>
+    <string name="chart_accessibility" tools:ignore="MissingTranslation">Chart in %1$s, %2$d readings</string>
+    <string name="chart_no_data" tools:ignore="MissingTranslation">No readings in this range. Enable monitoring to collect history.</string>
+    <string name="chart_touch_hint" tools:ignore="MissingTranslation">Tap a point to see its time and value</string>
+    <string name="chart_selection_unavailable" tools:ignore="MissingTranslation">The selected point is no longer in the available data. Tap another point to select it.</string>
+    <string name="health_weight_hint" tools:ignore="MissingTranslation">Point opacity reflects the measurement weight</string>
+    <string name="health_smoothing" tools:ignore="MissingTranslation">Fit window</string>
+    <string name="health_smoothing_off" tools:ignore="MissingTranslation">Off</string>
+    <string name="health_smoothing_days" tools:ignore="MissingTranslation">%d days</string>
+    <string name="health_smoothing_hint" tools:ignore="MissingTranslation">The fit uses valid capacities and weights within %s days on either side.</string>
+    <string name="health_fitted_point" tools:ignore="MissingTranslation">Window health estimate %s</string>
+    <string name="health_point_details" tools:ignore="MissingTranslation">Capacity %1$d / %2$d mAh · weight %3$s</string>
+    <string name="health_backfilled" tools:ignore="MissingTranslation">Recalculated from an older charge record</string>
+    <string name="health_open_session" tools:ignore="MissingTranslation">View charge record</string>
+    <string name="monitor_sampling" tools:ignore="MissingTranslation">Background sampling</string>
+    <string name="monitor_sampling_stale" tools:ignore="MissingTranslation">Sampling has paused. Check background settings.</string>
+    <string name="monitor_settings" tools:ignore="MissingTranslation">Monitoring settings</string>
+    <string name="sampling_interval_settings" tools:ignore="MissingTranslation">Sampling intervals</string>
+    <string name="monitor_alert_settings" tools:ignore="MissingTranslation">Battery alerts</string>
+    <string name="sampling_charging" tools:ignore="MissingTranslation">While charging</string>
+    <string name="sampling_screen_on" tools:ignore="MissingTranslation">Screen-on discharge</string>
+    <string name="sampling_screen_off" tools:ignore="MissingTranslation">Screen-off standby</string>
+    <string name="sampling_notice" tools:ignore="MissingTranslation">Shorter intervals mean more frequent sampling and may increase power use and stored data.</string>
+    <string name="setting_restore_default" tools:ignore="MissingTranslation">Restore default</string>
+    <string name="setting_seconds" tools:ignore="MissingTranslation">%d sec</string>
+    <string name="setting_save" tools:ignore="MissingTranslation">Save</string>
+    <string name="setting_cancel" tools:ignore="MissingTranslation">Cancel</string>
+    <string name="setting_range" tools:ignore="MissingTranslation">Enter %1$d–%2$d, in steps of %3$d</string>
+    <string name="setting_invalid" tools:ignore="MissingTranslation">Check the number and allowed range.</string>
+    <string name="log_data_size" tools:ignore="MissingTranslation">Total log data size</string>
+    <string name="log_used" tools:ignore="MissingTranslation">Used %s MB</string>
+    <string name="log_remaining" tools:ignore="MissingTranslation">Remaining %s MB</string>
+    <string name="log_exceeded" tools:ignore="MissingTranslation">Over limit by %s MB</string>
+    <string name="log_shrink_notice" tools:ignore="MissingTranslation">A smaller limit may remove the oldest eligible logs. Active sessions and protected recent data remain. Continue?</string>
+    <string name="charge_alert" tools:ignore="MissingTranslation">Charge level reminder</string>
+    <string name="charge_alert_threshold" tools:ignore="MissingTranslation">Remind at</string>
+    <string name="temperature_alert" tools:ignore="MissingTranslation">Temperature warning</string>
+    <string name="temperature_below" tools:ignore="MissingTranslation">Below</string>
+    <string name="temperature_above" tools:ignore="MissingTranslation">Above</string>
+    <string name="alerts_notifications_unavailable" tools:ignore="MissingTranslation">Notifications are blocked. Allow notifications or enable the reminder channel in system settings.</string>
+    <string name="alerts_open_settings" tools:ignore="MissingTranslation">Notification settings</string>
+    <string name="alerts_sampling_stopped" tools:ignore="MissingTranslation">Monitoring is stopped. Reminders depend on available battery readings.</string>
+    <string name="alert_channel_name" tools:ignore="MissingTranslation">Battery reminders</string>
+    <string name="alert_charge_title" tools:ignore="MissingTranslation">Charge level reached</string>
+    <string name="alert_charge_text" tools:ignore="MissingTranslation">Battery %1$d%% · reminder at %2$d%%</string>
+    <string name="alert_high_temperature_title" tools:ignore="MissingTranslation">Battery temperature is high</string>
+    <string name="alert_low_temperature_title" tools:ignore="MissingTranslation">Battery temperature is low</string>
+    <string name="alert_temperature_text" tools:ignore="MissingTranslation">Battery %1$.1f °C · threshold %2$.1f °C</string>
+    <string name="battery_profiles" tools:ignore="MissingTranslation">Battery profiles</string>
+    <string name="profile_original" tools:ignore="MissingTranslation">Original battery</string>
+    <string name="profile_current" tools:ignore="MissingTranslation">In use</string>
+    <string name="profile_archived" tools:ignore="MissingTranslation">Archived</string>
+    <string name="profile_replace" tools:ignore="MissingTranslation">Register battery replacement</string>
+    <string name="profile_name" tools:ignore="MissingTranslation">Name</string>
+    <string name="profile_capacity" tools:ignore="MissingTranslation">Design capacity (mAh)</string>
+    <string name="profile_effective" tools:ignore="MissingTranslation">Effective date and time</string>
+    <string name="profile_notes" tools:ignore="MissingTranslation">Notes (optional)</string>
+    <string name="profile_capacity_source" tools:ignore="MissingTranslation">Capacity source</string>
+    <string name="profile_source_system" tools:ignore="MissingTranslation">System reading</string>
+    <string name="profile_source_fallback" tools:ignore="MissingTranslation">Device specification</string>
+    <string name="profile_source_user" tools:ignore="MissingTranslation">User input</string>
+    <string name="profile_source_unknown" tools:ignore="MissingTranslation">Unavailable</string>
+    <string name="profile_edit_capacity" tools:ignore="MissingTranslation">Edit capacity</string>
+    <string name="profile_view_history" tools:ignore="MissingTranslation">View history</string>
+    <string name="profile_replace_notice" tools:ignore="MissingTranslation">Keep old records and health snapshots. The new battery learns health and endurance separately.</string>
+    <string name="profile_boundary_preview" tools:ignore="MissingTranslation">Review replacement boundary</string>
+    <string name="profile_boundary_counts" tools:ignore="MissingTranslation">%1$d sessions change profile; %2$d cross the boundary and are excluded from estimates. Original snapshots remain.</string>
+    <string name="profile_capacity_notice" tools:ignore="MissingTranslation">Change the estimate baseline for this profile. Saved health results retain their original baseline.</string>
+    <string name="backup_data" tools:ignore="MissingTranslation">Backup and restore</string>
+    <string name="backup_create" tools:ignore="MissingTranslation">Create ZIP backup</string>
+    <string name="backup_restore" tools:ignore="MissingTranslation">Restore ZIP backup</string>
+    <string name="backup_restore_settings" tools:ignore="MissingTranslation">Also restore monitoring settings</string>
+    <string name="backup_merge_notice" tools:ignore="MissingTranslation">Merge records and skip duplicates. Keep existing history, the active battery profile and the monitoring stop state.</string>
+    <string name="backup_restore_confirm" tools:ignore="MissingTranslation">Merge backup</string>
+    <string name="backup_saved" tools:ignore="MissingTranslation">Saved %1$s\n%2$s</string>
+    <string name="backup_merged" tools:ignore="MissingTranslation">Added %1$d · duplicates %2$d · skipped %3$d</string>
+    <string name="backup_capacity_blocked" tools:ignore="MissingTranslation">Restoring needs about %1$s MB; the limit is %2$s MB. Increase the log limit or cancel. No local records were removed.</string>
+    <string name="feature_working" tools:ignore="MissingTranslation">Working…</string>
+    <string name="feature_done" tools:ignore="MissingTranslation">Saved</string>
+    <string name="history_locate" tools:ignore="MissingTranslation">Locate record</string>
+    <string name="history_details" tools:ignore="MissingTranslation">Details</string>
+    <string name="history_date_slider" tools:ignore="MissingTranslation">Date slider</string>
+    <string name="history_latest" tools:ignore="MissingTranslation">Latest</string>
+    <string name="history_earliest" tools:ignore="MissingTranslation">Earliest</string>
+    <string name="history_located" tools:ignore="MissingTranslation">Located %s</string>
+    <string name="history_record_removed" tools:ignore="MissingTranslation">Record was removed; showing the nearest remaining record.</string>
+    <string name="estimate_explanation" tools:ignore="MissingTranslation">Estimate explanation</string>
+    <string name="quality_accumulating" tools:ignore="MissingTranslation">Accumulating measurements</string>
+    <string name="quality_few" tools:ignore="MissingTranslation">Few samples</string>
+    <string name="quality_anomalous" tools:ignore="MissingTranslation">Some samples are anomalous</string>
+    <string name="quality_variable" tools:ignore="MissingTranslation">Measurements vary</string>
+    <string name="quality_stable" tools:ignore="MissingTranslation">Data is fairly stable</string>
+    <string name="estimate_source" tools:ignore="MissingTranslation">Source</string>
+    <string name="estimate_source_counter" tools:ignore="MissingTranslation">Recorded charge counter and state of charge</string>
+    <string name="estimate_updated" tools:ignore="MissingTranslation">Last measurement</string>
+    <string name="estimate_window" tools:ignore="MissingTranslation">Summary window</string>
+    <string name="estimate_coverage" tools:ignore="MissingTranslation">Sampling coverage</string>
+    <string name="estimate_dispersion" tools:ignore="MissingTranslation">Capacity dispersion</string>
+    <string name="estimate_changes" tools:ignore="MissingTranslation">Why the estimate changed</string>
+    <string name="estimate_included" tools:ignore="MissingTranslation">Included in capacity estimates</string>
+    <string name="estimate_excluded" tools:ignore="MissingTranslation">Excluded from capacity estimates</string>
+    <string name="estimate_unreviewed" tools:ignore="MissingTranslation">Quality review pending</string>
+    <string name="estimate_version" tools:ignore="MissingTranslation">Evaluation version %d</string>
+    <string name="estimate_weight" tools:ignore="MissingTranslation">Span weight</string>
+    <string name="estimate_evidence" tools:ignore="MissingTranslation">Measurement evidence</string>
+    <string name="estimate_historical_notice" tools:ignore="MissingTranslation">Historical results retain their measured values and original baselines. Review only changes eligibility for the current summary.</string>
+    <string name="estimate_duration" tools:ignore="MissingTranslation">Effective measured duration</string>
+    <string name="estimate_span" tools:ignore="MissingTranslation">State-of-charge span</string>
+    <string name="change_new_valid" tools:ignore="MissingTranslation">A new valid measurement joined the window.</string>
+    <string name="change_window_left" tools:ignore="MissingTranslation">An earlier measurement left the recent 10-charge window.</string>
+    <string name="change_anomaly" tools:ignore="MissingTranslation">An anomalous measurement was excluded.</string>
+    <string name="change_capacity" tools:ignore="MissingTranslation">The design capacity baseline changed.</string>
+    <string name="change_profile" tools:ignore="MissingTranslation">The active battery changed.</string>
+    <string name="change_retention" tools:ignore="MissingTranslation">Retention changed the available records.</string>
+    <string name="change_centered" tools:ignore="MissingTranslation">Later valid measurements updated centered fit windows.</string>
+    <string name="quality_reason_not_charge" tools:ignore="MissingTranslation">Discharge record</string>
+    <string name="quality_reason_unfinished" tools:ignore="MissingTranslation">Session is unfinished</string>
+    <string name="quality_reason_interrupted" tools:ignore="MissingTranslation">Session was interrupted</string>
+    <string name="quality_reason_profile_boundary" tools:ignore="MissingTranslation">Session crosses a battery boundary</string>
+    <string name="quality_reason_details_unavailable" tools:ignore="MissingTranslation">Raw details are missing; cannot verify</string>
+    <string name="quality_reason_soc_missing" tools:ignore="MissingTranslation">State of charge is missing</string>
+    <string name="quality_reason_soc_invalid" tools:ignore="MissingTranslation">State of charge is invalid</string>
+    <string name="quality_reason_soc_reversed" tools:ignore="MissingTranslation">State of charge reversed while charging</string>
+    <string name="quality_reason_soc_jump" tools:ignore="MissingTranslation">State of charge jumped</string>
+    <string name="quality_reason_soc_span_small" tools:ignore="MissingTranslation">State-of-charge span is too small</string>
+    <string name="quality_reason_capacity_missing" tools:ignore="MissingTranslation">Charged capacity is missing</string>
+    <string name="quality_reason_capacity_implausible" tools:ignore="MissingTranslation">Capacity is outside the valid range</string>
+    <string name="quality_reason_counter_missing" tools:ignore="MissingTranslation">Charge counter is missing</string>
+    <string name="quality_reason_counter_invalid" tools:ignore="MissingTranslation">Charge counter is invalid</string>
+    <string name="quality_reason_counter_reversed" tools:ignore="MissingTranslation">Charge counter reversed or reset</string>
+    <string name="quality_reason_counter_jump" tools:ignore="MissingTranslation">Charge counter jumped</string>
+    <string name="quality_reason_sample_gap" tools:ignore="MissingTranslation">Large gaps in sampling</string>
+    <string name="quality_reason_time_order" tools:ignore="MissingTranslation">Sample timestamps are invalid</string>
+    <string name="estimate_gap" tools:ignore="MissingTranslation">Longest sampling gap</string>
+    <string name="forecast_source_apps" tools:ignore="MissingTranslation">Recent foreground app use</string>
+    <string name="forecast_source_history" tools:ignore="MissingTranslation">Recorded discharge sessions</string>
+    <string name="forecast_source_rate" tools:ignore="MissingTranslation">Recent charge measurements</string>
+    <string name="forecast_source_fallback" tools:ignore="MissingTranslation">Battery system reading or model fallback</string>
+    <string name="forecast_insufficient" tools:ignore="MissingTranslation">More data is needed for this prediction. Continue collecting.</string>
+    <string name="error_protected_limit" tools:ignore="MissingTranslation">Protected recent data needs at least %s MB. Increase the limit.</string>
+    <string name="error_boundary_changed" tools:ignore="MissingTranslation">Records changed after the preview. Review the replacement boundary again.</string>
+    <string name="error_boundary_invalid" tools:ignore="MissingTranslation">Choose a time within the active battery period and no later than now.</string>
+    <string name="error_backup_version" tools:ignore="MissingTranslation">This backup version is not supported.</string>
+    <string name="error_backup_invalid" tools:ignore="MissingTranslation">The backup is damaged or has invalid data. No records were imported.</string>
+    <string name="error_backup_large" tools:ignore="MissingTranslation">The backup exceeds the supported size or record limit.</string>
+    <string name="error_file_unavailable" tools:ignore="MissingTranslation">The selected file or save location is unavailable. Choose it again.</string>
+    <string name="error_operation_failed" tools:ignore="MissingTranslation">The operation could not finish. Existing records remain available.</string>
+    <string name="backup_retention_notice" tools:ignore="MissingTranslation">Skip records outside retention: %1$d sessions (365 days) and %2$d raw samples (3 days). Merge the remaining records.</string>
+    <string name="forecast_source_windows" tools:ignore="MissingTranslation">Valid charge-counter segments in the same screen and charge state</string>
+    <string name="estimate_counter_event" tools:ignore="MissingTranslation">%1$s → %2$s · %3$s mAh → %4$s mAh · SOC %5$s → %6$s</string>
+    <string name="quality_reason_net_discharge" tools:ignore="MissingTranslation">Net battery drain occurred while plugged in</string>
+    <string name="estimate_included_segment" tools:ignore="MissingTranslation">Included using a valid charge interval</string>
+    <string name="estimate_segment_soc" tools:ignore="MissingTranslation">Measured charge interval</string>
+    <string name="estimate_segment_capacity" tools:ignore="MissingTranslation">Capacity from this interval</string>
+    <string name="estimate_segment_charge" tools:ignore="MissingTranslation">Net charge in this interval</string>
+    <string name="estimate_segment_notice" tools:ignore="MissingTranslation">Only the interval above is used. The full session and anomalous readings are retained.</string>
+    <string name="estimate_segment_anomalies" tools:ignore="MissingTranslation">Changes elsewhere in this record</string>
+    <string name="history_close_detail">Close details</string>
+    <string name="history_select_detail">Select a session to view its details.</string>
+    <string name="session_detail_load_failed">Unable to read this session. Try again.</string>
+    <string name="session_detail_retry">Retry</string>
+    <string name="profile_effective_date">Date (yyyy-MM-dd)</string>
+    <string name="profile_effective_time">Time (HH:mm)</string>
+    <string name="history_loading" tools:ignore="MissingTranslation">Loading records…</string>
+    <string name="history_locating" tools:ignore="MissingTranslation">Locating…</string>
+    <string name="history_load_error" tools:ignore="MissingTranslation">Could not load records.</string>
+    <string name="history_retry" tools:ignore="MissingTranslation">Retry</string>
+    <string name="history_end" tools:ignore="MissingTranslation">Oldest saved record reached</string>
+    <string name="health_display_range" tools:ignore="MissingTranslation">Display range</string>
+    <string name="health_range_all" tools:ignore="MissingTranslation">All saved measurements</string>
+    <string name="health_range_days" tools:ignore="MissingTranslation">Recent days: %1$d</string>
+    <string name="health_range_adjust" tools:ignore="MissingTranslation">Adjust</string>
+    <string name="health_legend_measurement" tools:ignore="MissingTranslation">Measurements</string>
+    <string name="health_legend_fit" tools:ignore="MissingTranslation">Fitted line</string>
+    <string name="health_legend_fit_off" tools:ignore="MissingTranslation">Fitted line (off)</string>
+    <string name="estimate_count_scope" tools:ignore="MissingTranslation">Current battery profile · all saved records</string>
+    <string name="estimate_completed_count" tools:ignore="MissingTranslation">Completed charges</string>
+    <string name="estimate_eligible_count" tools:ignore="MissingTranslation">Eligible measurements</string>
+    <string name="estimate_excluded_count" tools:ignore="MissingTranslation">Excluded records</string>
+    <string name="estimate_pending_count" tools:ignore="MissingTranslation">Pending evaluation</string>
+    <string name="estimate_used_count" tools:ignore="MissingTranslation">Used in summary</string>
+    <string name="estimate_count_value" tools:ignore="MissingTranslation">%1$d</string>
+    <string name="capacity_comparison_title" tools:ignore="MissingTranslation">Capacity across measurement windows</string>
+    <string name="capacity_comparison_recent" tools:ignore="MissingTranslation">Latest group</string>
+    <string name="capacity_comparison_previous" tools:ignore="MissingTranslation">Previous group</string>
+    <string name="capacity_comparison_delta" tools:ignore="MissingTranslation">Recent minus previous</string>
+    <string name="capacity_comparison_accumulating" tools:ignore="MissingTranslation">Accumulating comparable data: 10 recent and at least 5 previous measurements are needed.</string>
+    <string name="capacity_comparison_baseline" tools:ignore="MissingTranslation">The profile or capacity baseline differs or is unavailable; these groups are not compared.</string>
+    <string name="capacity_comparison_method" tools:ignore="MissingTranslation">The measurement methods differ; these groups are not compared.</string>
+    <string name="capacity_comparison_notice" tools:ignore="MissingTranslation">This difference describes the measurements; it does not establish degradation or calibration.</string>
+    <string name="capacity_comparison_up" tools:ignore="MissingTranslation">Several subsequent measurements support an upward shift. The cause is unknown.</string>
+    <string name="capacity_comparison_down" tools:ignore="MissingTranslation">Several subsequent measurements support a downward shift. The cause is unknown.</string>
+    <string name="collection_quality_title" tools:ignore="MissingTranslation">Collection quality</string>
+    <string name="collection_switch" tools:ignore="MissingTranslation">Collection switch</string>
+    <string name="collection_enabled" tools:ignore="MissingTranslation">Enabled</string>
+    <string name="collection_disabled" tools:ignore="MissingTranslation">Disabled</string>
+    <string name="collection_last_sample" tools:ignore="MissingTranslation">Last saved sample</string>
+    <string name="collection_24h" tools:ignore="MissingTranslation">Last 24 hours</string>
+    <string name="collection_7d" tools:ignore="MissingTranslation">Last 7 days</string>
+    <string name="collection_not_ready" tools:ignore="MissingTranslation">No collection summary is available yet.</string>
+    <string name="collection_valid_count" tools:ignore="MissingTranslation">Valid / saved samples</string>
+    <string name="collection_longest_gap" tools:ignore="MissingTranslation">Longest observed gap</string>
+    <string name="collection_major_gaps" tools:ignore="MissingTranslation">Major gaps</string>
+    <string name="collection_intervals" tools:ignore="MissingTranslation">P50 ≈ %1$s · P90 ≈ %2$s</string>
+    <string name="collection_soc" tools:ignore="MissingTranslation">SOC availability</string>
+    <string name="collection_counter" tools:ignore="MissingTranslation">Charge counter availability</string>
+    <string name="collection_voltage" tools:ignore="MissingTranslation">Voltage availability</string>
+    <string name="collection_temperature" tools:ignore="MissingTranslation">Temperature availability</string>
+    <string name="collection_current" tools:ignore="MissingTranslation">Current availability</string>
+    <string name="collection_computed_at" tools:ignore="MissingTranslation">Summary updated %1$s</string>
+    <string name="collection_details" tools:ignore="MissingTranslation">Fields and diagnostics</string>
+    <string name="collection_method" tools:ignore="MissingTranslation">Valid means both SOC and the charge counter are available. Saved session samples are deduplicated by timestamp; interval distributions use consecutive samples in the same mode and session.</string>
+    <string name="collection_gap_rule" tools:ignore="MissingTranslation">Major gaps exceed three times the observed median and 2 minutes. Quantiles are approximate; the cause of a gap is unknown.</string>
+    <string name="collection_build" tools:ignore="MissingTranslation">App build</string>
+    <string name="collection_system" tools:ignore="MissingTranslation">Android / system build</string>
+    <string name="collection_settings_changed" tools:ignore="MissingTranslation">Last saved settings change</string>
+    <string name="collection_unknown" tools:ignore="MissingTranslation">Not recorded</string>
+    <string name="collection_current_settings" tools:ignore="MissingTranslation">Current intervals: charge / screen on / screen off</string>
+    <string name="collection_old_settings_notice" tools:ignore="MissingTranslation">These are the current settings. Targets and environment details were not recorded for older samples.</string>
+    <string name="collection_new_current_reads" tools:ignore="MissingTranslation">New current readings · about 7 days, grouped hourly</string>
+    <string name="collection_observed_since" tools:ignore="MissingTranslation">First recorded</string>
+    <string name="collection_current_available" tools:ignore="MissingTranslation">Available readings</string>
+    <string name="collection_current_blind" tools:ignore="MissingTranslation">Confirmed blind window</string>
+    <string name="collection_current_missing" tools:ignore="MissingTranslation">Not provided by system</string>
+    <string name="collection_current_error" tools:ignore="MissingTranslation">Read errors</string>
+    <string name="collection_current_invalid" tools:ignore="MissingTranslation">Out-of-range readings</string>
+    <string name="collection_current_notice" tools:ignore="MissingTranslation">These categories start with new collection. Older missing values remain unclassified. No serial numbers or exception messages are recorded.</string>
+    <string name="chart_colors" tools:ignore="MissingTranslation">Chart colors</string>
+    <string name="chart_color_measurement" tools:ignore="MissingTranslation">Measurement point color</string>
+    <string name="chart_color_fit" tools:ignore="MissingTranslation">Fitted line color</string>
+    <string name="chart_color_default" tools:ignore="MissingTranslation">Default green</string>
+    <string name="chart_color_hex" tools:ignore="MissingTranslation">Color code (#RRGGBB)</string>
+    <string name="chart_color_invalid" tools:ignore="MissingTranslation">Enter six hexadecimal digits, such as #2E7D32.</string>
+    <string name="chart_color_red" tools:ignore="MissingTranslation">Red</string>
+    <string name="chart_color_green" tools:ignore="MissingTranslation">Green</string>
+    <string name="chart_color_blue" tools:ignore="MissingTranslation">Blue</string>
+    <string name="details_expanded" tools:ignore="MissingTranslation">Expanded</string>
+    <string name="details_collapsed" tools:ignore="MissingTranslation">Collapsed</string>
+    <string name="estimate_measurement_basis" tools:ignore="MissingTranslation">Measurement basis</string>
+    <string name="estimate_measurement_method" tools:ignore="MissingTranslation">Use at most one valid interval per charge, weighted by its battery-level span. Reaching 100% is not required.</string>
+    <string name="estimate_aggregation_method" tools:ignore="MissingTranslation">Current capacity is the weighted mean of up to 10 latest eligible measurements. Health compares capacity with the design baseline.</string>
+    <string name="estimate_recent_count_value" tools:ignore="MissingTranslation">Latest %1$d</string>
+    <string name="estimate_evaluated_at" tools:ignore="MissingTranslation">Evaluated at</string>
+    <string name="session_health_assessment" tools:ignore="MissingTranslation">Health estimate</string>
+    <string name="forecast_session_count" tools:ignore="MissingTranslation">Valid sessions</string>
+    <string name="forecast_need_capacity" tools:ignore="MissingTranslation">Capacity is still being learned; predictions need more charge data.</string>
+    <string name="forecast_need_screen_on" tools:ignore="MissingTranslation">Not enough screen-on discharge data for this prediction.</string>
+    <string name="forecast_need_standby" tools:ignore="MissingTranslation">Not enough standby discharge data for this prediction.</string>
+    <string name="forecast_need_charge" tools:ignore="MissingTranslation">Not enough recent charge data to predict time to full.</string>
+    <string name="life_prediction_basis" tools:ignore="MissingTranslation">Endurance prediction basis</string>
+    <string name="life_charge_basis" tools:ignore="MissingTranslation">Time-to-full prediction basis</string>
+    <string name="capacity_comparison_group_value" tools:ignore="MissingTranslation">%1$d mAh · %2$d measurements</string>
+    <string name="capacity_comparison_basis" tools:ignore="MissingTranslation">Comparison basis</string>
+    <string name="capacity_comparison_rule" tools:ignore="MissingTranslation">Each group has up to 10 non-overlapping measurements. Compare only with 10 latest and at least 5 previous measurements using the same profile, baseline and method. A direction requires 3 consecutive rolling windows to exceed the larger of 3% of previous capacity or twice the combined standard error. This does not predict lifespan.</string>
+    <string name="backup_settings_notice" tools:ignore="MissingTranslation">Monitoring settings will also be restored. Stopped collection will not be started.</string>
+    <string name="profile_preview_boundary" tools:ignore="MissingTranslation">Preview boundary</string>
+    <string name="profile_replace_confirm" tools:ignore="MissingTranslation">Register replacement</string>
+</resources>

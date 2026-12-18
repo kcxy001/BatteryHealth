@@ -1,0 +1,9 @@
+# Modified from ABattery (https://github.com/abanana84/abattery); see NOTICE and LICENSE.
+blank_issues_enabled: false
+contact_links:
+  - name: 项目说明与真实界面
+    url: https://github.com/kcxy001/BatteryHealth#readme
+    about: 查看电池健康的功能、使用方法和手机/平板截图。
+  - name: 数据来源与估计含义
+    url: https://github.com/kcxy001/BatteryHealth/blob/main/docs/android-battery-data.md
+    about: 区分系统读数、容量测量和使用历史估计。

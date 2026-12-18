@@ -1,0 +1,126 @@
+{
+  "project": "电池健康 / Battery Health",
+  "capture_date": "2026-12-18",
+  "app_version": "1.3.0-preview.1",
+  "app_version_code": 17,
+  "application_id": "io.github.kcxy001.batteryhealth",
+  "source_state": "initial public import; see git log",
+  "build_type": "debug",
+  "signing": "Android debug keystore generated automatically for local testing; not a distribution key",
+  "app_apk_sha256": "fa6f985221dc0300c0f370fe366882b26eb09ed69508df23a8ff1d0b86295a71",
+  "environment": {
+    "android": "16 / API 36",
+    "abi": "x86_64",
+    "sdk_image": "google_apis android-36 x86_64",
+    "emulator_model": "sdk_gphone64_x86_64"
+  },
+  "capture_method": "adb exec-out screencap -p on an isolated API 36 emulator",
+  "data_provenance": {
+    "synthetic": true,
+    "description": "Generated locally from deterministic synthetic records; profile is visibly named 演示电池 (Demo battery), notes state it is synthetic, and no personal device database or raw capture was used.",
+    "phone_session_rows": 84,
+    "tablet_session_rows": 84
+  },
+  "postprocessing": {
+    "status_bar_cropped": true,
+    "phone_crop_top_px": 126,
+    "tablet_crop_top_px": 70,
+    "app_content_edited": false,
+    "image_editor_used": false,
+    "png_reencoded": true,
+    "note": "Only the host status bar above the app window was cropped to omit emulator clock/icons. App pixels and values are unchanged; decoded crops were pixel-compared with raw captures."
+  },
+  "images": [
+    {
+      "file": "phone-home.png",
+      "crop_top_px": 126,
+      "width_px": 1080,
+      "height_px": 2274,
+      "bytes": 135771,
+      "sha256": "4334e7863da4b4e36a2b549c49cc47725a3407f3ef3873ab0585f1b2cdcb1982",
+      "device": "Android API 36 phone-size window",
+      "window_size_px": "1080x2400 at 420 dpi",
+      "page": "主页与健康趋势",
+      "store_copy": "fastlane/metadata/android/en-US/images/phoneScreenshots/1.png",
+      "raw_capture_sha256": "016852d27decdcdf53ebe1a453b2d2dcc8817b45f44ac608a91d024d1ad3022a"
+    },
+    {
+      "file": "phone-history.png",
+      "crop_top_px": 126,
+      "width_px": 1080,
+      "height_px": 2274,
+      "bytes": 194619,
+      "sha256": "14980b84334cc96ee8ed22b1bb8e4fa31c317c00f2506a43f5eec3dba7adfee3",
+      "device": "Android API 36 phone-size window",
+      "window_size_px": "1080x2400 at 420 dpi",
+      "page": "充放电历史",
+      "store_copy": "fastlane/metadata/android/en-US/images/phoneScreenshots/3.png",
+      "raw_capture_sha256": "269ba33a135deb0cb66ce3c21f6e8c16ba3a7f12e0741762c9d3375b18959f44"
+    },
+    {
+      "file": "phone-endurance.png",
+      "crop_top_px": 126,
+      "width_px": 1080,
+      "height_px": 2274,
+      "bytes": 147610,
+      "sha256": "4a8207b436c38cd8b578e8cdb42d5eea3d567d5425db3c6c969a7e676c4e9ea1",
+      "device": "Android API 36 phone-size window",
+      "window_size_px": "1080x2400 at 420 dpi",
+      "page": "亮屏/待机续航与依据",
+      "store_copy": "fastlane/metadata/android/en-US/images/phoneScreenshots/2.png",
+      "raw_capture_sha256": "129a48d607ebf5532eff2c470093d3f1acd1c365a218b48ebff4028c4e6d7861"
+    },
+    {
+      "file": "phone-settings.png",
+      "crop_top_px": 126,
+      "width_px": 1080,
+      "height_px": 2274,
+      "bytes": 152711,
+      "sha256": "abbce77f28c106ca383173d3e7212a403514aaca1156bb4333c3637da574d176",
+      "device": "Android API 36 phone-size window",
+      "window_size_px": "1080x2400 at 420 dpi",
+      "page": "监控设置与提醒",
+      "store_copy": "fastlane/metadata/android/en-US/images/phoneScreenshots/4.png",
+      "raw_capture_sha256": "5033d5c440cb1e75f1dd334f15ba25bc7d4b27f132663fffda877b836a95d394"
+    },
+    {
+      "file": "tablet-home.png",
+      "crop_top_px": 70,
+      "width_px": 2400,
+      "height_px": 1434,
+      "bytes": 180878,
+      "sha256": "606694a73a7ae53933fad0d246f72decae2799460a9d4f33250445da1a986a32",
+      "device": "Android API 36 tablet-size window",
+      "window_size_px": "2400x1504 at 360 dpi",
+      "page": "双列主页",
+      "store_copy": null,
+      "raw_capture_sha256": "07850cb9c97e349a0415850a9af6ba884a3244c91b75a26370fb9a9547d61109"
+    },
+    {
+      "file": "tablet-history.png",
+      "crop_top_px": 70,
+      "width_px": 2400,
+      "height_px": 1434,
+      "bytes": 205323,
+      "sha256": "c74f1f6b8a894500f0531ef192b41e61fcdd782bcfd546430a5ef86e9ce22ec0",
+      "device": "Android API 36 tablet-size window",
+      "window_size_px": "2400x1504 at 360 dpi",
+      "page": "历史列表与会话详情分栏",
+      "store_copy": null,
+      "raw_capture_sha256": "0c1e38cf3d79f88d0361ba334f88352d955798e982a8cb37cd2f05f8ab01fbbc"
+    },
+    {
+      "file": "tablet-settings.png",
+      "crop_top_px": 70,
+      "width_px": 2400,
+      "height_px": 1434,
+      "bytes": 177827,
+      "sha256": "70f0876d7a28ec3a76f7a069b8631a0878b30b709bb827644e92c93c417d426f",
+      "device": "Android API 36 tablet-size window",
+      "window_size_px": "2400x1504 at 360 dpi",
+      "page": "双列监控设置",
+      "store_copy": null,
+      "raw_capture_sha256": "0afd854c6831ad6272fa440ac8c0557ed57d869388288249eed07054249299c5"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+Battery Health / 电池健康
+Copyright 2026 Battery Health contributors
+
+This repository is an independent community derivative of ABattery, now
+renamed abCheck, by abanana84:
+  https://github.com/abanana84/abattery
+  https://github.com/abanana84/abCheck
+
+The upstream code snapshot used for this derivative is commit
+f825aff9f215c8aebdb02e649fef7854d1f6eb1d. Its LICENSE file is the Apache
+License 2.0, with the copyright notice "Copyright 2026 ABattery contributors".
+That license and notice are retained verbatim in LICENSE. The upstream tree
+at that revision contains no NOTICE file.
+
+This project is not an official ABattery/abCheck release and is not endorsed
+by its maintainers. The ABattery name is used only to describe provenance.
+
+Upstream material has been modified for this derivative. Modifications include
+product identity and build metadata, the independent application id, battery
+history and health estimation features, endurance and app-drain analysis,
+battery profiles, backup and restore, collection diagnostics, adaptive UI
+components, localization, tests, documentation, and community metadata.
+Modified upstream files carry a conspicuous change notice where their format
+allows a comment; for constrained metadata values the change is recorded here.
+
+New and modified material in this repository is distributed under the Apache
+License 2.0. See LICENSE for the complete terms. Dependency licenses remain
+with their respective projects and are not changed by this notice.

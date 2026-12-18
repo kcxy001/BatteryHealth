@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Modified from ABattery (https://github.com/abanana84/abattery); see NOTICE and LICENSE. -->
+<resources>
+    <string name="app_name">Batterijgezondheid en cycli</string>
+    <string name="app_bar_title">Batterijgezondheid</string>
+    <string name="section_status">Status</string>
+    <string name="status_charging">Opladen</string>
+    <string name="status_discharging">Ontladen</string>
+    <string name="status_full">Vol</string>
+    <string name="status_not_charging">Laadt niet</string>
+    <string name="status_unknown">Onbekend</string>
+    <string name="plug_ac">Netstroom</string>
+    <string name="plug_usb">USB</string>
+    <string name="plug_dock">Dock</string>
+    <string name="plug_wireless">Draadloos</string>
+    <string name="health_excellent">Uitstekend</string>
+    <string name="health_good">Goed</string>
+    <string name="health_fair">Redelijk</string>
+    <string name="health_poor">Slecht</string>
+    <string name="health_unknown">Onbekend</string>
+    <string name="section_temperature">Temperatuur</string>
+    <string name="section_voltage">Spanning</string>
+    <string name="section_power">Vermogen</string>
+    <string name="current_flow_title">Stroom</string>
+    <string name="label_cycle_count">Aantal cycli</string>
+    <string name="value_na">N.v.t.</string>
+    <string name="cycle_estimated">~%d</string>
+    <string name="msg_reading_battery">Batterijgegevens lezen…</string>
+    <string name="em_dash">—</string>
+    <string name="cd_more_options">Meer opties</string>
+    <string name="menu_language">Taal</string>
+    <string name="menu_about">Over</string>
+    <string name="language_title">Taal kiezen</string>
+    <string name="language_follow_system">Systeemtaal gebruiken</string>
+    <string name="dialog_version">Versie %1$s</string>
+    <string name="action_ok">OK</string>
+    <string name="action_close">Sluiten</string>
+    <string name="cd_theme_menu">Thema</string>
+    <string name="theme_system">Zelfde als apparaat</string>
+    <string name="theme_light">Licht</string>
+    <string name="theme_dark">Donker</string>
+    <string name="history_close_detail">Details sluiten</string>
+    <string name="history_select_detail">Selecteer een sessie om de details te bekijken.</string>
+    <string name="session_detail_load_failed">Deze sessie kan niet worden gelezen. Probeer opnieuw.</string>
+    <string name="session_detail_retry">Opnieuw proberen</string>
+    <string name="profile_effective_date">Datum (yyyy-MM-dd)</string>
+    <string name="profile_effective_time">Tijd (HH:mm)</string>
+</resources>
