@@ -4,9 +4,9 @@
 
 本文件记录本衍生项目的源码与功能变化，不沿用上游 ABattery 的发行说明。版本号与源码标记不代表已经创建 GitHub Release、完成签名或承诺稳定支持。上游关系见 [README](README.md#开发背景与上游关系)。
 
-## 源码预览：`1.3.0-preview.1`（versionCode 17）
+## 预发布：`1.3.0-preview.1`（versionCode 17）
 
-首个公开源码预览，尚未创建 Git 标签或 GitHub Release。
+首个公开预发布版本，提供使用独立发行密钥签名的 APK 和 SHA-256 校验文件。见 [GitHub Release](https://github.com/kcxy001/BatteryHealth/releases/tag/v1.3.0-preview.1)。
 
 ### 开源准备
 

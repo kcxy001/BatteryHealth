@@ -4,7 +4,7 @@
 
 Battery Health is a local-first Android battery manager for phones and tablets, developed as an independent derivative of the open-source ABattery project. It connects live readings, long-lived charge and discharge sessions, measured capacity, health trends and personalized endurance estimates so that results can be traced back to the records that produced them. The app has no account system, ads or analytics SDK and does **not** request the Android Internet permission.
 
-> **Project status: first open-source preview candidate `1.3.0-preview.1` (versionCode 17).** This is a sanitized, independently validated source release candidate, not an official ABattery/abCheck build and not a published stable release. A preview label is not a stability guarantee.
+> **Project status: first open-source pre-release `1.3.0-preview.1` (versionCode 17).** This independent derivative of ABattery/abCheck now provides a signed APK. The preview still needs validation on more devices.
 
 [![Android CI](https://github.com/kcxy001/BatteryHealth/actions/workflows/android.yml/badge.svg)](https://github.com/kcxy001/BatteryHealth/actions/workflows/android.yml)
 [![Apache License 2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
@@ -53,7 +53,9 @@ Version, window configuration, data provenance, pixel dimensions and SHA-256 are
 
 ## Install and use
 
-No public GitHub Release or release-signed APK exists yet. After maintainers approve and publish a release, download it from the [repository Releases page](https://github.com/kcxy001/BatteryHealth/releases). Until then, build a Debug APK from source as described below.
+Download the signed APK from [v1.3.0-preview.1](https://github.com/kcxy001/BatteryHealth/releases/tag/v1.3.0-preview.1). Android 8.0 or newer is required.
+
+[Download APK](https://github.com/kcxy001/BatteryHealth/releases/download/v1.3.0-preview.1/BatteryHealth-1.3.0-preview.1.apk) · [SHA-256 checksum](https://github.com/kcxy001/BatteryHealth/releases/download/v1.3.0-preview.1/BatteryHealth-1.3.0-preview.1.apk.sha256)
 
 1. Open the home screen for live readings. Background sampling is off by default and starts only when you enable it.
 2. Choose separate charging, screen-on and screen-off intervals, alerts and log capacity in monitor settings.
@@ -65,7 +67,7 @@ No public GitHub Release or release-signed APK exists yet. After maintainers app
 
 - Package: `io.github.kcxy001.batteryhealth`. This is a distinct app identity, **not** an in-place upgrade of an existing `com.abanana.abattery` installation or the upstream package. It has its own Android app-sandbox data directory and does not overwrite those installations.
 - A compatible ZIP backup exported from an older version can be imported through the system picker. Keep the original app and a full backup before trying a migration; do not delete the only copy of your records. This public candidate has not performed a cross-package migration on a user's physical phone.
-- A formal release signing key is not yet selected. The Debug APK is for testing only and is not a suitable long-term distribution signature. Signing and publication require maintainer decisions before any external action.
+- Public releases use this project's independent release signing key. If you previously installed a self-built Debug APK with the same package name, export a compatible backup first; the different signing certificate requires reinstalling the app when switching to the Release APK.
 
 ## How capacity and health are estimated
 
@@ -96,7 +98,7 @@ Screen-on and standby are estimated separately. App-level endurance appears only
 
 ## Current limitations
 
-- This is a preview candidate, not a stable public release; there is no formally signed release APK yet.
+- This is a pre-release that still needs validation across more devices and use cases.
 - Capacity, health and endurance are estimates from readable signals and local history, not laboratory measurements or manufacturer service diagnostics. Usage and charging changes affect results.
 - Some devices do not expose a charge counter, design capacity, full-charge capacity or cycle count. The app can only display available data or ask for more usable records.
 - Background cadence depends on Android power management and OEM policy. Not every UI clock tick reads the hardware, and scheduling is not a guarantee of exact wake-up seconds.
@@ -122,7 +124,7 @@ python3 -B scripts/generate_locale_strings.py --check
 python3 -B -m unittest discover -s scripts/tests -v
 ```
 
-Release builds enable R8 shrinking and keep the checked-in rules. The repository contains **no signing configuration or key**. A plain `assembleRelease` produces an unsigned verification artifact; a formal release must be signed by maintainers in a controlled environment. See [validation.md](docs/validation.md).
+Release builds enable R8 shrinking and keep the checked-in rules. The repository contains **no signing configuration or key**. A plain `assembleRelease` produces an unsigned artifact; maintainers sign and verify the distribution APK in a controlled environment before uploading it to GitHub Releases. See [validation.md](docs/validation.md).
 
 ## Roadmap — not implemented in this round
 

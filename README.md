@@ -6,7 +6,7 @@
 
 电池健康是一个面向 Android 手机和平板的本地电池管理应用，基于开源项目 ABattery 持续二次开发。它把实时读数、长期充放电会话、实测容量、健康趋势和个性化续航估计连接起来，让你能查看每个结果依据了哪些记录。应用不需要账号，不含广告或统计 SDK，也不申请网络权限。
 
-> **项目状态：首个开源预览候选 `1.3.0-preview.1`（versionCode 17）。** 这是经过脱敏和独立验证的公开源码版本，不是 ABattery/abCheck 官方发行版，也不是已创建的正式 Release。版本标记不表示稳定版承诺。
+> **项目状态：首个开源预发布版本 `1.3.0-preview.1`（versionCode 17）。** 本项目是 ABattery/abCheck 的独立衍生版本，已提供签名 APK。预发布版本仍需更多设备上的验证。
 
 [![Android CI](https://github.com/kcxy001/BatteryHealth/actions/workflows/android.yml/badge.svg)](https://github.com/kcxy001/BatteryHealth/actions/workflows/android.yml)
 [![Apache License 2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
@@ -61,7 +61,9 @@
 
 ## 安装与使用
 
-当前尚未创建公开 GitHub Release 或发布签名 APK。准备验收时可从本仓库的 [Releases](https://github.com/kcxy001/BatteryHealth/releases) 下载（发布后可用）；在正式发布前，请按下方[从源码构建](#从源码构建)生成 Debug APK。
+从 [v1.3.0-preview.1 Release](https://github.com/kcxy001/BatteryHealth/releases/tag/v1.3.0-preview.1) 下载签名 APK，最低支持 Android 8.0。
+
+[下载 APK](https://github.com/kcxy001/BatteryHealth/releases/download/v1.3.0-preview.1/BatteryHealth-1.3.0-preview.1.apk) · [SHA-256 校验文件](https://github.com/kcxy001/BatteryHealth/releases/download/v1.3.0-preview.1/BatteryHealth-1.3.0-preview.1.apk.sha256)
 
 1. 打开主页查看实时读数；后台采样默认关闭，需要长期记录时手动开启。
 2. 在监控设置中分别设置充电、亮屏放电与灭屏待机的采样间隔，以及提醒和日志容量。
@@ -73,7 +75,7 @@
 
 - 包名：`io.github.kcxy001.batteryhealth`。公开包是**独立安装身份**，不是原有 `com.abanana.abattery` 安装或上游包的原位升级；不会共用 Android 应用沙盒数据目录，也不会覆盖它们的安装。
 - 旧版本中导出的兼容 ZIP 备份可由新包通过系统文件选择器尝试恢复；恢复前请保留原应用和完整备份，不要删除唯一原始记录。本公开包未在真实用户手机上执行跨包升级或迁移。
-- 正式 Release 的签名密钥尚未确定；Debug APK 仅用于测试，不能作为长期分发签名。签名与发布需要维护者在外部操作前确认，见下文“当前限制”。
+- 公开 Release 使用本项目的独立发行签名。此前安装过相同包名的自行构建 Debug APK 时，请先导出兼容备份；由于签名不同，首次改用 Release APK 需要重新安装。
 
 ## 电池容量和健康度如何估算
 
@@ -98,13 +100,13 @@
 ## 兼容性与验证范围
 
 - 最低支持 **Android 8.0/API 26**，`compileSdk`/`targetSdk` 为 **36**。构建使用 JDK 17、Android SDK 36、Gradle 8.14.5 Wrapper。
-- 本轮公开候选的 JVM 回归在 Windows/JDK 17 实际执行；APK 构建、Lint 与独立副本验证结果见[本次验证记录](docs/validation.md#当前候选验证记录)。配置的 GitHub Actions 将在仓库公开并启用后，在 Ubuntu/JDK 17 上执行同样的源码检查。
+- 本轮公开候选的 JVM 回归在 Windows/JDK 17 实际执行；APK 构建、Lint 与独立副本验证结果见[本次验证记录](docs/validation.md#当前候选验证记录)。配置的 GitHub Actions 在 Ubuntu/JDK 17 上执行同样的源码检查，实际运行结果见仓库 Actions 页面。
 - 早期版本（1.2.3）的本地记录中有 Xiaomi 14（Android 16/API 36）与 nubia NP05J 平板（Android 16/API 36）的真机浏览、安装与界面捕获；这些是历史材料来源，**不等于**本公开包已在这两台实体设备上重新验收。当前公开界面图来自 API 36 隔离模拟器。
 - 不同厂商对电流、温度、容量、循环和充放电计数的公开程度不同；缺失值会显示为 `N/A` 或说明不足，不做跨机型准确率承诺。API 26～29 的窗口回退分支、厂商分屏、折叠铰链、ChromeOS 键鼠、TalkBack 实际朗读仍需在对应设备补验。
 
 ## 当前限制
 
-- 这是预览候选，不是已经稳定发布的正式版本；尚未生成使用维护者正式签名密钥的 Release APK。
+- 这是预发布版本，尚未完成所有设备和使用场景的验证。
 - 健康度、满充容量和续航都是基于设备可读信号与本地历史的估算，不等同于实验室测量或厂商服务诊断；充电与使用方式变化会影响结果。
 - 部分设备不提供电荷计数器、设计容量、满充容量或循环信息；应用只能显示已有数据或要求继续积累。
 - 后台采样的实际频率受 Android 电源管理和厂商策略影响；应用显示逻辑出于省电考虑并非每个读秒都触发。
@@ -130,7 +132,7 @@ python3 -B scripts/generate_locale_strings.py --check
 python3 -B -m unittest discover -s scripts/tests -v
 ```
 
-Release 构建已启用 R8 代码缩减并保留必要规则；仓库**不包含**签名配置或密钥。默认 `assembleRelease` 生成未签名产物，仅用于配置检查；正式发布必须由维护者在受控环境提供签名。构建与验证细节见 [验证指南](docs/validation.md)。
+Release 构建已启用 R8 代码缩减并保留必要规则；仓库**不包含**签名配置或密钥。默认 `assembleRelease` 生成未签名产物；维护者在受控环境签名并验证后，将发行 APK 上传至 GitHub Release。构建与验证细节见 [验证指南](docs/validation.md)。
 
 ## 后续方向
 
