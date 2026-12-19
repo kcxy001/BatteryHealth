@@ -8,7 +8,7 @@
 
 > **项目状态：首个开源预览候选 `1.3.0-preview.1`（versionCode 17）。** 这是经过脱敏和独立验证的公开源码版本，不是 ABattery/abCheck 官方发行版，也不是已创建的正式 Release。版本标记不表示稳定版承诺。
 
-[![目标仓库 Android CI](https://github.com/kcxy001/BatteryHealth/actions/workflows/android.yml/badge.svg)](https://github.com/kcxy001/BatteryHealth/actions/workflows/android.yml)
+[![Android CI](https://github.com/kcxy001/BatteryHealth/actions/workflows/android.yml/badge.svg)](https://github.com/kcxy001/BatteryHealth/actions/workflows/android.yml)
 [![Apache License 2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
 [![Android 8.0+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg)](https://developer.android.com/)
 
@@ -144,7 +144,7 @@ Release 构建已启用 R8 代码缩减并保留必要规则；仓库**不包含
 
 ## 参与贡献
 
-欢迎提交可复现的问题、设备读数差异、翻译、文档修正、测试和实现。先阅读 [贡献指南](CONTRIBUTING.md) 与 [行为约定](CODE_OF_CONDUCT.md)。提交前请去除账号、设备标识、应用使用明细、原始数据库和完整备份；不要公开安全漏洞的可利用细节。问题与设备反馈入口见 [SUPPORT.md](SUPPORT.md) 和仓库 Issue 模板（目标仓库：`https://github.com/kcxy001/BatteryHealth/issues`）。当前尚未创建远端仓库，这一链接将在发布后生效。
+欢迎提交可复现的问题、设备读数差异、翻译、文档修正、测试和实现。先阅读 [贡献指南](.github/CONTRIBUTING.md) 与 [行为约定](.github/CODE_OF_CONDUCT.md)。提交前请去除账号、设备标识、应用使用明细、原始数据库和完整备份；不要公开安全漏洞的可利用细节。问题与设备反馈入口见 [SUPPORT.md](.github/SUPPORT.md) 和仓库 Issue 模板（[GitHub Issues](https://github.com/kcxy001/BatteryHealth/issues)）。
 
 ## 来源、许可证与致谢
 

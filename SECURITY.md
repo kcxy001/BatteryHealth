@@ -8,7 +8,7 @@
 
 ## 私下报告
 
-仓库公开后，优先使用 GitHub 仓库 **Security → Report a vulnerability** 私密漏洞报告入口；该入口需要维护者在托管端启用。若当前看不到私密报告入口，请不要在公开 Issue 中披露可利用细节、真实用户数据或密钥；通过 GitHub 联系维护者 [@kcxy001](https://github.com/kcxy001) 请求私密渠道，并且只提供最小必要的信息。
+优先使用 GitHub 仓库 **Security → Report a vulnerability** 私密漏洞报告入口；该入口需要维护者在托管端启用。若当前看不到私密报告入口，请不要在公开 Issue 中披露可利用细节、真实用户数据或密钥；通过 GitHub 联系维护者 [@kcxy001](https://github.com/kcxy001) 请求私密渠道，并且只提供最小必要的信息。
 
 ## 信息与范围
 

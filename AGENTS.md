@@ -1,6 +1,6 @@
 # 项目维护与自动化贡献约束
 
-本文件面向在本仓库工作的贡献者与自动化编码代理。参与本项目即需遵守 [行为约定](CODE_OF_CONDUCT.md)、[贡献指南](CONTRIBUTING.md) 和 [许可证](LICENSE)。
+本文件面向在本仓库工作的贡献者与自动化编码代理。参与本项目即需遵守 [行为约定](.github/CODE_OF_CONDUCT.md)、[贡献指南](.github/CONTRIBUTING.md) 和 [许可证](LICENSE)。
 
 ## 先读
 

@@ -6,7 +6,7 @@ Battery Health is a local-first Android battery manager for phones and tablets, 
 
 > **Project status: first open-source preview candidate `1.3.0-preview.1` (versionCode 17).** This is a sanitized, independently validated source release candidate, not an official ABattery/abCheck build and not a published stable release. A preview label is not a stability guarantee.
 
-[![Android CI (target repository)](https://github.com/kcxy001/BatteryHealth/actions/workflows/android.yml/badge.svg)](https://github.com/kcxy001/BatteryHealth/actions/workflows/android.yml)
+[![Android CI](https://github.com/kcxy001/BatteryHealth/actions/workflows/android.yml/badge.svg)](https://github.com/kcxy001/BatteryHealth/actions/workflows/android.yml)
 [![Apache License 2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
 [![Android 8.0+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg)](https://developer.android.com/)
 
@@ -53,7 +53,7 @@ Version, window configuration, data provenance, pixel dimensions and SHA-256 are
 
 ## Install and use
 
-No public GitHub Release or release-signed APK exists yet. After maintainers approve and publish a release, download it from the [target repository Releases page](https://github.com/kcxy001/BatteryHealth/releases). Until then, build a Debug APK from source as described below.
+No public GitHub Release or release-signed APK exists yet. After maintainers approve and publish a release, download it from the [repository Releases page](https://github.com/kcxy001/BatteryHealth/releases). Until then, build a Debug APK from source as described below.
 
 1. Open the home screen for live readings. Background sampling is off by default and starts only when you enable it.
 2. Choose separate charging, screen-on and screen-off intervals, alerts and log capacity in monitor settings.
@@ -90,7 +90,7 @@ Screen-on and standby are estimated separately. App-level endurance appears only
 ## Compatibility and validation scope
 
 - Minimum **Android 8.0 / API 26**; `compileSdk` and `targetSdk` are **36**. Build uses JDK 17, Android SDK 36 and the repository's Gradle 8.14.5 wrapper.
-- JVM regression, lint and APK build were actually run for this candidate on Windows/JDK 17. The configured GitHub Actions workflow repeats source checks on Ubuntu/JDK 17 after the repository is published and enabled.
+- JVM regression, lint and APK build were actually run for this candidate on Windows/JDK 17. The GitHub Actions workflow is configured to repeat source checks on Ubuntu/JDK 17. See Actions for actual run results.
 - Early 1.2.3 development records include installation/browsing and UI captures on a Xiaomi 14 (Android 16/API 36) and a nubia NP05J tablet (Android 16/API 36). Those are provenance of earlier materials, **not** a claim that this public package was revalidated on those physical devices. Public screenshots here come from API 36 isolated emulators.
 - Manufacturers expose current, temperature, capacity, cycle and charge-counter data differently. Missing values show `N/A` or an explanation instead of invented numbers; no per-device accuracy claim is made. API 26–29 window fallback, vendor split-screen, foldable hinges, ChromeOS pointer/keyboard and spoken TalkBack output still need validation on suitable devices.
 
@@ -136,7 +136,7 @@ This public repository includes no machine-learning coursework, training scripts
 
 ## Contributing and support
 
-Reproducible bugs, device-reading differences, translations, documentation fixes, tests and implementation changes are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) and [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) first. Remove accounts, device identifiers, app-usage details, raw databases and full backups before posting. Do not disclose exploitable security details in a public issue. See [SUPPORT.md](SUPPORT.md); target issue tracker: `https://github.com/kcxy001/BatteryHealth/issues` (not yet created at handoff).
+Reproducible bugs, device-reading differences, translations, documentation fixes, tests and implementation changes are welcome. Read [CONTRIBUTING.md](.github/CONTRIBUTING.md) and [CODE_OF_CONDUCT.md](.github/CODE_OF_CONDUCT.md) first. Remove accounts, device identifiers, app-usage details, raw databases and full backups before posting. Do not disclose exploitable security details in a public issue. See [SUPPORT.md](.github/SUPPORT.md) and [GitHub Issues](https://github.com/kcxy001/BatteryHealth/issues).
 
 ## License, provenance and acknowledgements
 

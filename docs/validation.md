@@ -63,11 +63,11 @@ adb -s emulator-5554 shell am instrument -w -r \
 
 - 展示图由当前候选 APK 在隔离模拟器上运行实际 Compose 界面取得；演示数据库明确标记为合成数据，不用用户数据库。
 - 每张图记录版本、源码/APK 哈希、窗口尺寸、数据性质与文件 SHA-256，见 [截图清单](images/screenshots.json)。
-- 首次公开前不提供实体真机下载；调试 APK 仅供本地验证，正式签名与 Release 发布由维护者在独立外部步骤确认。
+- 当前没有正式签名的下载 APK；调试 APK 仅供本地验证，正式签名与 Release 发布由维护者在独立外部步骤确认。
 - 不要在项目文档或 Git 中保留带有原始实体设备记录、账号、通知、精确使用时间、真实应用使用明细或未脱敏数据库的截图；这些历史材料不随公开仓库分发。
 
 ## 当前候选验证记录
 
 2026-12-18 的源码候选已在 Windows、JDK 17.0.20.1+1、Android SDK Platform 36 与 Gradle 8.14.5 Wrapper 上实际运行本地检查：UI 规则为 26 个接入文件、109 条覆盖；16 份语言资源通过（英文和中文各 382 键，其余 14 种各 44 键）；8 项 Python 测试通过；JVM 测试 20 个套件共 126 项、0 失败/错误/跳过；Lint 为 0 错误、50 警告、5 提示；Debug APK、Android 测试 APK 和未签名 Release 配置构建通过。API 36 隔离模拟器上的全量 instrumentation 运行共 30 项：28 项通过，2 项分别因未传入 `capturePerformance=true`、`historyFeedbackProbe=true` 而按设计跳过，不能算作通过。截图验证覆盖浅色、中文界面的手机与平板窗口；本轮没有在公开包上重跑英文、深色、大字体、极低高度、厂商分屏、折叠铰链、TalkBack、API 26～29 或实体真机完整矩阵，也没有宣称远端 GitHub Actions 已运行。公开源码已在只含已提交文件的全新本地克隆中独立完成 Python/JVM/Lint/APK 构建；调试/未签名产物不声称逐字节可复现。
 
-GitHub Actions 使用仓库中的 [.github/workflows/android.yml](../.github/workflows/android.yml)，权限只有 `contents: read`，依赖公开 Maven 仓库和 Ubuntu 托管 Runner，不引用其他仓库或本机路径。工作流在仓库首次公开并启用后才会实际运行，本地结果不冒充远端 CI 已通过。
+GitHub Actions 使用仓库中的 [.github/workflows/android.yml](../.github/workflows/android.yml)，权限只有 `contents: read`，依赖公开 Maven 仓库和 Ubuntu 托管 Runner，不引用其他仓库或本机路径。工作流按配置在 main 分支的推送与拉取请求上触发，实际运行结果以仓库的 Actions 页面为准。
