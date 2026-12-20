@@ -23,6 +23,8 @@ components, localization, tests, documentation, and community metadata.
 Modified upstream files carry a conspicuous change notice where their format
 allows a comment; for constrained metadata values the change is recorded here.
 
-New and modified material in this repository is distributed under the Apache
-License 2.0. See LICENSE for the complete terms. Dependency licenses remain
+Project contributions through commit 2ba4313538d17f0baf3a1d6fc470903baf3a5f4f
+were distributed under Apache License 2.0 (LICENSE). See the license
+section of README.en.md for the scope of subsequent contributions.
+Dependency licenses remain
 with their respective projects and are not changed by this notice.

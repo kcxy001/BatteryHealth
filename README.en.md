@@ -7,7 +7,8 @@ Battery Health is a local-first Android battery manager for phones and tablets, 
 > **Project status: first open-source pre-release `1.3.0-preview.1` (versionCode 17).** This independent derivative of ABattery/abCheck now provides a signed APK. The preview still needs validation on more devices.
 
 [![Android CI](https://github.com/kcxy001/BatteryHealth/actions/workflows/android.yml/badge.svg)](https://github.com/kcxy001/BatteryHealth/actions/workflows/android.yml)
-[![Apache License 2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
+[![Apache 2.0](https://img.shields.io/badge/base-Apache--2.0-blue.svg)](LICENSE)
+[![MITNC-1.0](https://img.shields.io/badge/new%20maintainer%20work-MITNC--1.0-red.svg)](LICENSE-MITNC)
 [![Android 8.0+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg)](https://developer.android.com/)
 
 ## Background and relationship to upstream
@@ -144,7 +145,11 @@ Reproducible bugs, device-reading differences, translations, documentation fixes
 
 This is an independent derivative of [ABattery](https://github.com/abanana84/abattery), now [abCheck](https://github.com/abanana84/abCheck). The original [Apache License 2.0](LICENSE) and copyright notice **Copyright 2026 ABattery contributors** are retained verbatim. We thank the ABattery author and contributors for the foundation; upstream contributions are not this fork's independent work.
 
-Compared with upstream, this repository adds or reworks session history and health analysis, app-drain attribution, profiles, backup/restore, adaptive layouts, diagnostics and localization. Modified upstream files carry a change notice; see [NOTICE](NOTICE). New and modified material is distributed under the same Apache-2.0 license. Third-party dependencies are declared in the Gradle version catalog and are used under their respective open-source licenses (AndroidX, Jetpack Compose, Kotlin, Hilt, Room, Paging, JUnit and others). No paid font or third-party artwork requiring a separate license is bundled. The ABattery name is used only for provenance and does not imply an official release or upstream endorsement.
+Compared with upstream, this repository adds or reworks session history and health analysis, app-drain attribution, profiles, backup/restore, adaptive layouts, diagnostics and localization. Modified upstream files carry a change notice; see [NOTICE](NOTICE).
+
+Material through commit `2ba4313538d1` retains its existing terms. After that commit, [MITNC-1.0](LICENSE-MITNC) applies by default to original additions and original portions of changes that maintainer kcxy001 has the right to license. It grants no rights to Anthropic or the other excluded parties it defines. Upstream material and external contributions submitted under [Apache-2.0](LICENSE) retain that license. Include both licenses and [NOTICE](NOTICE) when redistributing a version containing both kinds of material.
+
+Third-party dependencies are declared in the Gradle version catalog and are used under their respective open-source licenses (AndroidX, Jetpack Compose, Kotlin, Hilt, Room, Paging, JUnit and others). No paid font or third-party artwork requiring a separate license is bundled. The ABattery name is used only for provenance and does not imply an official release or upstream endorsement.
 
 ---
 

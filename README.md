@@ -9,7 +9,8 @@
 > **项目状态：首个开源预发布版本 `1.3.0-preview.1`（versionCode 17）。** 本项目是 ABattery/abCheck 的独立衍生版本，已提供签名 APK。预发布版本仍需更多设备上的验证。
 
 [![Android CI](https://github.com/kcxy001/BatteryHealth/actions/workflows/android.yml/badge.svg)](https://github.com/kcxy001/BatteryHealth/actions/workflows/android.yml)
-[![Apache License 2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
+[![Apache 2.0](https://img.shields.io/badge/base-Apache--2.0-blue.svg)](LICENSE)
+[![MITNC-1.0](https://img.shields.io/badge/new%20maintainer%20work-MITNC--1.0-red.svg)](LICENSE-MITNC)
 [![Android 8.0+](https://img.shields.io/badge/Android-8.0%2B-3DDC84.svg)](https://developer.android.com/)
 
 
@@ -152,7 +153,11 @@ Release 构建已启用 R8 代码缩减并保留必要规则；仓库**不包含
 
 本项目是 [ABattery](https://github.com/abanana84/abattery)（现 [abCheck](https://github.com/abanana84/abCheck)）的独立衍生作品。原始项目采用 [Apache License 2.0](LICENSE)，原始版权声明为 **Copyright 2026 ABattery contributors**，已完整保留。我们感谢 ABattery 作者与贡献者提供的基础实现；上游贡献不等同于本项目的独立开发成果。
 
-相较上游，本仓库新增并调整了会话记录与健康分析、应用耗电、多档案、备份恢复、自适应界面、诊断与本地化等实现，修改过的上游文件附有修改声明；见 [NOTICE](NOTICE)。新增内容和修改同样按 Apache-2.0 分发。第三方依赖通过 Gradle 版本目录声明，均为其各自许可证下的开源库（AndroidX、Jetpack Compose、Kotlin、Hilt、Room、Paging、JUnit 等）；没有随仓库分发需要额外授权的付费字体或第三方图片。ABattery 的名称仅用于来源说明，不代表本项目得到上游官方认可。
+相较上游，本仓库新增并调整了会话记录与健康分析、应用耗电、多档案、备份恢复、自适应界面、诊断与本地化等实现，修改过的上游文件附有修改声明；见 [NOTICE](NOTICE)。
+
+截至提交 `2ba4313538d1` 的项目内容继续按原许可分发。此后，维护者 kcxy001 有权授权的原创新增内容及修改中的原创部分默认采用 [MITNC-1.0](LICENSE-MITNC)，该许可不向 Anthropic 及条款所列关联方授予权利。上游代码及其他贡献者按 Apache-2.0 提交的内容仍适用 [Apache-2.0](LICENSE)。分发包含两类内容的版本时，请保留两份许可和 [NOTICE](NOTICE)。
+
+第三方依赖通过 Gradle 版本目录声明，均为其各自许可证下的开源库（AndroidX、Jetpack Compose、Kotlin、Hilt、Room、Paging、JUnit 等）；没有随仓库分发需要额外授权的付费字体或第三方图片。ABattery 的名称仅用于来源说明，不代表本项目得到上游官方认可。
 
 ---
 
