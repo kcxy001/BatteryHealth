@@ -2,6 +2,8 @@
 
 # 电池健康 · Battery Health
 
+**[下载 APK v1.3.0-preview.1（Android 8.0+）](https://github.com/kcxy001/BatteryHealth/releases/download/v1.3.0-preview.1/BatteryHealth-1.3.0-preview.1.apk)** · [发布说明](https://github.com/kcxy001/BatteryHealth/releases/tag/v1.3.0-preview.1) · [SHA-256 校验文件](https://github.com/kcxy001/BatteryHealth/releases/download/v1.3.0-preview.1/BatteryHealth-1.3.0-preview.1.apk.sha256)
+
 **记录每次充放电，理解电池容量与健康趋势，并按自己的使用历史估计续航。**
 
 电池健康是一个面向 Android 手机和平板的本地电池管理应用，基于开源项目 ABattery 持续二次开发。它把实时读数、长期充放电会话、实测容量、健康趋势和个性化续航估计连接起来，让你能查看每个结果依据了哪些记录。应用不需要账号，不含广告或统计 SDK，也不申请网络权限。
@@ -63,8 +65,6 @@
 ## 安装与使用
 
 从 [v1.3.0-preview.1 Release](https://github.com/kcxy001/BatteryHealth/releases/tag/v1.3.0-preview.1) 下载签名 APK，最低支持 Android 8.0。
-
-[下载 APK](https://github.com/kcxy001/BatteryHealth/releases/download/v1.3.0-preview.1/BatteryHealth-1.3.0-preview.1.apk) · [SHA-256 校验文件](https://github.com/kcxy001/BatteryHealth/releases/download/v1.3.0-preview.1/BatteryHealth-1.3.0-preview.1.apk.sha256)
 
 1. 打开主页查看实时读数；后台采样默认关闭，需要长期记录时手动开启。
 2. 在监控设置中分别设置充电、亮屏放电与灭屏待机的采样间隔，以及提醒和日志容量。

@@ -1,5 +1,7 @@
 # Battery Health
 
+**[Download APK v1.3.0-preview.1 (Android 8.0+)](https://github.com/kcxy001/BatteryHealth/releases/download/v1.3.0-preview.1/BatteryHealth-1.3.0-preview.1.apk)** · [Release notes](https://github.com/kcxy001/BatteryHealth/releases/tag/v1.3.0-preview.1) · [SHA-256 checksum](https://github.com/kcxy001/BatteryHealth/releases/download/v1.3.0-preview.1/BatteryHealth-1.3.0-preview.1.apk.sha256)
+
 **Record every charge and discharge, understand capacity and health trends, and estimate endurance from your own usage history.**
 
 Battery Health is a local-first Android battery manager for phones and tablets, developed as an independent derivative of the open-source ABattery project. It connects live readings, long-lived charge and discharge sessions, measured capacity, health trends and personalized endurance estimates so that results can be traced back to the records that produced them. The app has no account system, ads or analytics SDK and does **not** request the Android Internet permission.
@@ -55,8 +57,6 @@ Version, window configuration, data provenance, pixel dimensions and SHA-256 are
 ## Install and use
 
 Download the signed APK from [v1.3.0-preview.1](https://github.com/kcxy001/BatteryHealth/releases/tag/v1.3.0-preview.1). Android 8.0 or newer is required.
-
-[Download APK](https://github.com/kcxy001/BatteryHealth/releases/download/v1.3.0-preview.1/BatteryHealth-1.3.0-preview.1.apk) · [SHA-256 checksum](https://github.com/kcxy001/BatteryHealth/releases/download/v1.3.0-preview.1/BatteryHealth-1.3.0-preview.1.apk.sha256)
 
 1. Open the home screen for live readings. Background sampling is off by default and starts only when you enable it.
 2. Choose separate charging, screen-on and screen-off intervals, alerts and log capacity in monitor settings.
