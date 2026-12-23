@@ -6,49 +6,40 @@ updates:
       interval: monthly
     open-pull-requests-limit: 5
     groups:
-      androidx:
-        patterns:
-          - "androidx.*"
-        update-types:
-          - minor
-          - patch
       kotlin-toolchain:
         patterns:
-          - "org.jetbrains.kotlin*"
-          - "org.jetbrains.kotlinx*"
+          - "org.jetbrains.kotlin.*"
           - "com.google.devtools.ksp"
-        update-types:
-          - minor
-          - patch
       hilt:
         patterns:
           - "com.google.dagger*"
-          - "androidx.hilt*"
-        update-types:
-          - minor
-          - patch
+          - "androidx.hilt:*"
+      room:
+        patterns:
+          - "androidx.room:*"
+      lifecycle:
+        patterns:
+          - "androidx.lifecycle:*"
+      paging:
+        patterns:
+          - "androidx.paging:*"
     ignore:
       - dependency-name: "*"
-        update-types:
-          - "version-update:semver-major"
+        update-types: ["version-update:semver-major"]
+      # PR #2 pulled in Navigation and Lifecycle requiring API 37 and AGP 9.1.
+      # Keep AndroidX on current minor lines until the SDK migration.
+      - dependency-name: "androidx.*"
+        update-types: ["version-update:semver-minor"]
+      # PR #3 requires a Kotlin/Compose DSL migration. Review KSP alongside Kotlin.
+      - dependency-name: "org.jetbrains.kotlin.*"
+        update-types: ["version-update:semver-minor"]
+      - dependency-name: "com.google.devtools.ksp"
+        update-types: ["version-update:semver-minor"]
+      - dependency-name: "org.jetbrains.kotlinx:kotlinx-coroutines-*"
+        update-types: ["version-update:semver-minor"]
+      # PR #4 introduced Kotlin 2.1 metadata unsupported by the current lint stack.
       - dependency-name: "com.google.dagger*"
-        versions:
-          # Hilt 2.58+ requires a coordinated Kotlin/KSP migration.
-          - ">= 2.58.0"
-      - dependency-name: "androidx.hilt:*"
-        versions:
-          # AndroidX Hilt 1.4 requires API 37 and AGP 9.1.
-          - ">= 1.4.0"
-      # Newer AndroidX lines require a coordinated compile SDK and AGP migration.
-      - dependency-name: "androidx.core:*"
-        versions:
-          - ">= 1.16.0"
-      - dependency-name: "androidx.lifecycle:*"
-        versions:
-          - ">= 2.9.0"
-      - dependency-name: "androidx.activity:*"
-        versions:
-          - ">= 1.10.0"
+        update-types: ["version-update:semver-minor"]
 
   - package-ecosystem: github-actions
     directory: /
